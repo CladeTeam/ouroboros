@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ouroboros-protein"
+version = "0.1.0"
+description = "Bidirectional protein/text inference and LoRA adaptation for Ouroboros"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.6",
+    "transformers>=4.48.3,<4.52",
+    "huggingface-hub>=0.28,<1",
+    "sentencepiece>=0.1.99",
+    "safetensors>=0.4.3",
+]
+
+[project.optional-dependencies]
+lora = ["peft>=0.15.2,<0.16"]
+
+[project.scripts]
+ouroboros = "ouroboros.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ouroboros"]

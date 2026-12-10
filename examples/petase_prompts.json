@@ -1,0 +1,14 @@
+[
+  {
+    "id": "petase-tier1",
+    "text": "Belongs to the alpha/beta hydrolase superfamily. Involved in the degradation of the plastic poly(ethylene terephthalate) (PET). Catalyzes the hydrolysis of PET to produce mono(2-hydroxyethyl) terephthalate (MHET) as the major product."
+  },
+  {
+    "id": "petase-tier2",
+    "text": "Belongs to the alpha/beta hydrolase superfamily and the cutinase family. Esterase that hydrolyzes pNP-butyrate and is involved in cell wall biosynthesis."
+  },
+  {
+    "id": "petase-tier3",
+    "text": "Belongs to the alpha/beta hydrolase superfamily. Features a conserved core fold and shows general esterase activity."
+  }
+]
