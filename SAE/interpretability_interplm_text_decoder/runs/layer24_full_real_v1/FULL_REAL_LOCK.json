@@ -1,0 +1,42 @@
+{
+  "status": "frozen_before_full_real_launch",
+  "scope": "real_decoder_only_one_complete_training_coverage",
+  "reason_for_solo_run": "User requested real SAE first; random self-generated baseline is separate and does not gate this training run.",
+  "candidate_selection": {
+    "source": "runs/layer24_extended_6x5000/validation20_biology/validation20_candidate_review.md",
+    "source_manifest_sha256": "e550472184f3d019e94254fd6882c2de777a47cf589ec73c9bb0ae65436bf1c1",
+    "selected_candidate": "main_14_w10240_lr2e-04_l10.07",
+    "basis": "Highest mean best F1 among six prespecified 5000-update survivors on fixed validation20; validation20 is not reused to stop this full run."
+  },
+  "input": {
+    "token_manifest_sha256": "02a4cac3e6214d48b9eead2cf5fe09e1ba4bcebc022267658ee482a3a7b9e6d5",
+    "training_proteins": 4393928,
+    "generated_content_states": 601705337,
+    "expected_sae_updates": 293802,
+    "protein_length_rule": "0 < full protein length < 511; no truncation",
+    "generation": "real decoder own protein-only greedy tokens, no reference text",
+    "representation": "text decoder block[23] output before final decoder normalization",
+    "replay": "teacher-forced on saved real tokens; keep content positions, count argmax mismatches",
+    "normalization_sha256": "f0f6a25a74d59db0b6de0bede951868a4f4c65788761b285b8729cc99a0b23cf",
+    "normalization_origin": "deterministic 10000 training proteins only"
+  },
+  "sae": {
+    "architecture": "InterPLM ReLU+L1",
+    "activation_dim": 1024,
+    "dictionary_size": 10240,
+    "learning_rate": 0.0002,
+    "l1_penalty": 0.07,
+    "seed": 17,
+    "warmup_steps": 1000,
+    "sae_batch_size": 2048,
+    "replay_batch_size": 48,
+    "shuffle_buffer_tokens": 65536,
+    "checkpoint_every_chunks": 20,
+    "log_every_steps": 250,
+    "epochs": 1
+  },
+  "code_sha256": "b9b7c46416b8b201e91550abb09ec9296c5d1fbd37b280bc180b4bb7b2c01fc3",
+  "checkpoint_sha256": "f11f6295794d027e03d6844d5b6d685641ca04d3558536416663ffddaa0b4067",
+  "validation_used_for_training": false,
+  "test_accessed": false
+}

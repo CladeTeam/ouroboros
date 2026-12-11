@@ -1,0 +1,90 @@
+{
+  "level1": {
+    "real": {
+      "n": 335,
+      "macro_f1": 0.4986224406106273,
+      "non_aa_n": 224,
+      "non_aa_macro_f1": 0.5009297580021205,
+      "max_f1_error": 1.1102230246251565e-16,
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\runs\\layer24_full_real_v1\\test_locked_real_v1\\locked_test_results_335.tsv",
+      "sha256": "105435fa41e01af148a7de19f951e2297a31eb209e13faa4031fb0c964567caf"
+    },
+    "random_self": {
+      "n": 335,
+      "macro_f1": 0.022116544400842573,
+      "non_aa_n": 224,
+      "non_aa_macro_f1": 0.017294642682776973,
+      "max_f1_error": 5.551115123125783e-17,
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\runs\\random_self_nonpad_layer24_full_v1\\test_locked_random_self_v1\\locked_test_results_335.tsv",
+      "sha256": "be6688b55f70db2b6f0525c7813f7afd4c5ccefcf2708952d87b0f1e2e02be84"
+    }
+  },
+  "level3": {
+    "validation": {
+      "tp": 562,
+      "fp": 188,
+      "fn": 18079,
+      "n": 421,
+      "precision": 0.7493333333333333,
+      "recall": 0.03014859717826297,
+      "f1": 0.05796503532566655
+    },
+    "test": {
+      "tp": 648,
+      "fp": 207,
+      "fn": 23285,
+      "n": 421,
+      "precision": 0.7578947368421053,
+      "recall": 0.027075586010947228,
+      "f1": 0.052283362917540745
+    }
+  },
+  "level4": {
+    "validation": {
+      "mention_omission": {
+        "finite": 10,
+        "positive": [
+          "Domain_ABC transporter / f1655",
+          "Domain_Carrier / f2750",
+          "Region_Domain III / f3920",
+          "Domain_Protein kinase / f6919"
+        ]
+      },
+      "phrase_background": {
+        "finite": 10,
+        "positive": [
+          "Region_Domain III / f3920",
+          "Domain_Glutaredoxin / f6232",
+          "Domain_Protein kinase / f6919"
+        ]
+      }
+    },
+    "test": {
+      "mention_omission": {
+        "finite": 6,
+        "positive": [
+          "Domain_ABC transporter / f1655",
+          "Domain_Carrier / f2750",
+          "Domain_Protein kinase / f6919"
+        ]
+      },
+      "phrase_background": {
+        "finite": 9,
+        "positive": [
+          "Region_Domain III / f3920",
+          "Domain_Protein kinase / f6919"
+        ]
+      }
+    },
+    "mention_omission_positive_intersection": [
+      "Domain_ABC transporter / f1655",
+      "Domain_Carrier / f2750",
+      "Domain_Protein kinase / f6919"
+    ],
+    "phrase_background_positive_intersection": [
+      "Domain_Protein kinase / f6919",
+      "Region_Domain III / f3920"
+    ]
+  },
+  "verification_scope": "Saved count tables and source inspection. GPU extraction and training were not rerun."
+}

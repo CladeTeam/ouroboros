@@ -1,0 +1,18 @@
+{
+  "status": "authorized_nonsemantic_partition_fix_after_test_decode_before_test_matching",
+  "date": "2026-09-15",
+  "parent_text_rule_lock_sha256": "c793892c3c306bcc612f7a45ce9b8b77983edf84168b0a5d804d0014e3f0090c",
+  "test_text_decoded": true,
+  "test_rule_matches_computed": false,
+  "test_metrics_computed": false,
+  "observed_failure": "Evaluator count gate found 16786 records instead of the manifest-locked 20897 and terminated before matching.",
+  "root_cause": "The decoder partition conditional assigned hash-bucket 0 test records the validation-only label mapping_dev20. Exactly 4111 test records were mislabeled; token IDs, token pieces, accession and generated text were unaffected.",
+  "authorized_correction": [
+    "For test mode, evaluate every decoded record because the entire decoded file is already manifest-locked to the test token corpus.",
+    "Correct future decoder partition assignment so every test record is labeled test.",
+    "Do not modify any of the 449 concept classes, 866 accepted patterns, context requirements, negation rules or temporal windows.",
+    "Re-run validation_eval80 with the corrected matcher and require bit-identical scientific counts and metrics before test matching."
+  ],
+  "selection_based_on_test_semantics": false,
+  "rules_sha256_unchanged": "2a52abca4d11fdbd87d0e2c3dceb1f2e3dc1463655fe1c4a4f1de5dc3d7ee1f1"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "text_rules_locked_before_test_decode",
+  "locked_at_local_date": "2026-09-15",
+  "test_text_accessed": false,
+  "protocol_sha256": "6f0143bde35ed2267092a143fcf47bc77bc1274334226e795b4fd70b0da58bb7",
+  "rules_sha256": "2a52abca4d11fdbd87d0e2c3dceb1f2e3dc1463655fe1c4a4f1de5dc3d7ee1f1",
+  "rule_freeze_manifest_sha256": "290d0d0a61706e6c574c7f117216eb9365db8e20e6a489da77e585502d77ca37",
+  "matcher_sha256": "8895c0ecf458cde9be382cf49d8ebc7640e318903090a2e59aa91784a3e462b2",
+  "decoder_sha256": "5c3437d28064e83eaabb78cb1f031d564b2c75410b160ccf9bf00be3dcc1dcad",
+  "validation_evaluation_sha256": "b7cfcba1107a5dec1230d2c8764420690a37e840e8dd2622062111f7f5602d23",
+  "validation_eval80": {
+    "proteins": 16876,
+    "text_evaluable_concepts": 421,
+    "not_text_evaluable_concepts": 28,
+    "protein_concept_match_events": 750,
+    "precision_micro": 0.7493333333333333,
+    "recall_micro": 0.03014859717826297,
+    "f1_micro": 0.05796503532566654,
+    "selection_or_tuning_on_eval80": false
+  },
+  "test_application": {
+    "feature_selection": "none",
+    "alias_changes": "forbidden",
+    "context_rule_changes": "forbidden",
+    "temporal_window_changes": "forbidden",
+    "case_selection_changes": "forbidden"
+  }
+}

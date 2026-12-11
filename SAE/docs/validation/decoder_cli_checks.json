@@ -1,0 +1,74 @@
+[
+  {
+    "script": "decoder/server_bundle_v1/scripts/local_replay_train_sae.py",
+    "returncode": 0,
+    "usage": "usage: local_replay_train_sae.py [-h] --mode {moments,train} --bundle-root",
+    "stderr": ""
+  },
+  {
+    "script": "decoder/train_random_self_nonpad_sae.py",
+    "returncode": 0,
+    "usage": "usage: train_random_self_nonpad_sae.py [-h] --bundle-root BUNDLE_ROOT --tokens",
+    "stderr": ""
+  },
+  {
+    "script": "decoder/run_real_full_validation.py",
+    "returncode": 0,
+    "usage": "usage: run_real_full_validation.py [-h]",
+    "stderr": ""
+  },
+  {
+    "script": "decoder/run_real_locked_test.py",
+    "returncode": 0,
+    "usage": "usage: run_real_locked_test.py [-h] [--replay-batch-size REPLAY_BATCH_SIZE]",
+    "stderr": ""
+  },
+  {
+    "script": "decoder/run_random_self_locked_evaluation.py",
+    "returncode": 0,
+    "usage": "usage: run_random_self_locked_evaluation.py [-h]",
+    "stderr": ""
+  },
+  {
+    "script": "decoder/text_alignment_v1/extract_selected_feature_token_curves.py",
+    "returncode": 0,
+    "usage": "usage: extract_selected_feature_token_curves.py [-h] --split {validation,test}",
+    "stderr": ""
+  },
+  {
+    "script": "decoder/text_alignment_v1/analyze_level4_feature_text_alignment.py",
+    "returncode": 0,
+    "usage": "usage: analyze_level4_feature_text_alignment.py [-h] --split {validation,test}",
+    "stderr": ""
+  },
+  {
+    "script": "decoder/text_alignment_v1/evaluate_text_rules.py",
+    "returncode": 0,
+    "usage": "usage: evaluate_text_rules.py [-h] --mode {validation_eval80,test} --decoded",
+    "stderr": ""
+  },
+  {
+    "script": "decoder/text_alignment_v1/decode_text_corpus.py",
+    "returncode": 0,
+    "usage": "usage: decode_text_corpus.py [-h] --split {validation,test} --tokens TOKENS",
+    "stderr": ""
+  },
+  {
+    "script": "decoder/text_alignment_v1/select_high_value_features.py",
+    "returncode": 0,
+    "usage": "usage: select_high_value_features.py [-h] --experiment-root EXPERIMENT_ROOT",
+    "stderr": ""
+  },
+  {
+    "script": "decoder/random_self_generation_full/random_token_worker.py",
+    "returncode": 0,
+    "usage": "usage: random_token_worker.py [-h] --bundle-root BUNDLE_ROOT --repo REPO",
+    "stderr": ""
+  },
+  {
+    "script": "decoder/random_self_eval_server_v1/random_eval_token_worker.py",
+    "returncode": 0,
+    "usage": "usage: random_eval_token_worker.py [-h] --bundle-root BUNDLE_ROOT --repo REPO",
+    "stderr": ""
+  }
+]

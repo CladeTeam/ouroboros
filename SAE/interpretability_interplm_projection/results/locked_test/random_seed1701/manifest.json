@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "run_name": "random_model_baseline_coverage_w10240_lr2e-4_l10.04",
+  "selection_lock_id": "b2aa2fcc132029d3b7308321ff09ebb1245a5c190070695efc1d451957611579",
+  "selection_source": "full validation shards 0-24",
+  "evaluation_source": "one-shot test shards 25-49",
+  "selection_performed_on_test": false,
+  "normalization_source": "locked full-validation feature maxima",
+  "thresholds_changed_on_test": false,
+  "concept_eligibility_changed_on_test": false,
+  "test_proteins": 20897,
+  "test_residues": 5426950,
+  "concepts": 449,
+  "eligible_concepts": 335,
+  "eligible_non_aa_concepts": 224,
+  "unique_locked_features": 339,
+  "mean_test_f1": 0.0895510425211077,
+  "mean_test_f1_non_aa": 0.043806491729476,
+  "mean_validation_f1": 0.13804079046500708,
+  "mean_validation_f1_non_aa": 0.1003774555075714,
+  "representation_randomization": {
+    "randomized": true,
+    "method": "independent within-tensor permutation of protein encoder and fc_p2t parameters",
+    "seed": 1701,
+    "tensors": 196,
+    "elements": 303220224
+  },
+  "test_accessed": true,
+  "result_sha256": "11ef1a873ed6e1c0cf459389dd1abf79bf039eb5f52c43f698fadcf6ee2fed89"
+}

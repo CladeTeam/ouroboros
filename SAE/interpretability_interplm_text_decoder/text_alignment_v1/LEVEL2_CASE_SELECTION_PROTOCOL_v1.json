@@ -1,0 +1,42 @@
+{
+  "status": "frozen_before_token_activation_extraction",
+  "frozen_at_local_date": "2026-09-15",
+  "purpose": "Select real-SAE Layer-24 features and validation examples without inspecting token-level activation alignment or test outcomes.",
+  "source_split": "full validation only",
+  "test_accessed_for_selection": false,
+  "text_match_results_accessed_for_selection": false,
+  "frozen_inputs": {
+    "text_alignment_protocol_sha256": "6f0143bde35ed2267092a143fcf47bc77bc1274334226e795b4fd70b0da58bb7",
+    "validation_feature_concept_lock_sha256": "77fbd1c7aeb86ea03176cdd6068b889fe47cb8c715bbe2dc8ab6f846fa157631",
+    "validation_feature_cache_manifest_sha256": "9badff520a296aacff969c86fa0bbc997ac2e0ee76185489d6fe65739cd88025",
+    "validation_feature_denominators_sha256": "7a40c6a97de73374906d6268cc34fb7e2949740e2e48ead7efc298c15a375d61",
+    "validation_target_manifest_sha256": "6e88a140366f55fd19e24670f52f994926152c48aab047ac1e256243f2784532"
+  },
+  "high_value_feature_concept_filter": {
+    "eligible": true,
+    "aa_level": false,
+    "validation_f1_minimum_inclusive": 0.65,
+    "validation_positive_proteins_minimum_inclusive": 10,
+    "expected_concept_rows": 81,
+    "expected_unique_features": 57
+  },
+  "feature_case_selection": {
+    "unit": "unique high-value feature",
+    "ranking_value": "per-protein maximum raw feature activation divided by that feature's frozen full-validation maximum",
+    "number_per_feature": 12,
+    "ranking": "descending normalized activation, then ascending accession",
+    "selection_scope": "all 21,045 validation proteins",
+    "selection_ignores": [
+      "generated text",
+      "token-level peak location",
+      "frozen text-rule match status",
+      "test data"
+    ],
+    "truth_annotation": "After ranking, attach official truth and locked protein-level prediction for every qualifying concept associated with the feature; truth never changes ranking."
+  },
+  "level4_analysis_scope": {
+    "validation_primary": "mapping_eval80 only",
+    "validation_rule_development_partition": "mapping_dev20 excluded from inferential Level-4 validation summaries",
+    "test": "all test proteins, using the frozen features, denominators, text rules and temporal windows without selection"
+  }
+}

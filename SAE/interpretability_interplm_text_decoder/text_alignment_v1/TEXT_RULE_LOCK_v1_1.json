@@ -1,0 +1,38 @@
+{
+  "status": "text_rules_locked_after_test_decode_before_test_matching",
+  "locked_at_local_date": "2026-09-15",
+  "test_text_accessed": true,
+  "test_rule_matches_computed": false,
+  "test_metrics_computed": false,
+  "parent_rule_lock_sha256": "c793892c3c306bcc612f7a45ce9b8b77983edf84168b0a5d804d0014e3f0090c",
+  "partition_fix_addendum_sha256": "9c6c35febf14aa1b41916b6468e63624afb4b1a5223291415b6365e6968bee35",
+  "protocol_sha256": "6f0143bde35ed2267092a143fcf47bc77bc1274334226e795b4fd70b0da58bb7",
+  "rules_sha256": "2a52abca4d11fdbd87d0e2c3dceb1f2e3dc1463655fe1c4a4f1de5dc3d7ee1f1",
+  "matcher_sha256": "9378e3831e81da0dffb9e0466ee9a9a7e50ff9b3ecdb96625d698d1a9e3468ab",
+  "corrected_decoder_sha256": "d2bb08b129f3c3ed171da1bcefd6f2590ed6ebb5ff6a2fb12b6d67488bdf6758",
+  "validation_evaluation_sha256": "4e5d179d168563f90930a99cc72acf4d4b336f3ebe0a8de35614806713482f92",
+  "decoded_test_sha256": "7d18c80022134c966f0d9ee0c0c305f72c0ed4ae5fb7555ec8e42f3e2f77506e",
+  "validation_regression_check": {
+    "scientific_counts_and_metrics_identical_to_v1": true,
+    "proteins": 16876,
+    "match_events": 750,
+    "tp": 562,
+    "fp": 188,
+    "fn": 18079,
+    "micro_f1": 0.05796503532566654
+  },
+  "unchanged": [
+    "all 449 concept classes",
+    "all 866 accepted token patterns",
+    "context, negation, and uncertainty rules",
+    "high-value feature definition",
+    "temporal windows"
+  ],
+  "test_application": {
+    "record_selection": "all 20897 records in the manifest-locked decoded test artifact",
+    "feature_selection": "none",
+    "alias_changes": "forbidden",
+    "context_rule_changes": "forbidden",
+    "temporal_window_changes": "forbidden"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "config": {
+    "name": "projection_w10240_lr2e-4_l10.04_seed17",
+    "dictionary_size": 10240,
+    "learning_rate": 0.0002,
+    "l1_penalty": 0.04,
+    "seed": 17
+  },
+  "step": 500000,
+  "total_steps": 500000,
+  "data_state": {
+    "epoch": 1,
+    "next_shard_position": 625,
+    "completed_shards_total": 5625,
+    "trained_residues": 1023770305,
+    "coverage_guarantee": "all 5000 shuffled shards are exhausted before epoch increment",
+    "final_partial_chunk": true
+  },
+  "checkpoint_sha256": "f11f6295794d027e03d6844d5b6d685641ca04d3558536416663ffddaa0b4067",
+  "arguments": {
+    "total_steps": 500000,
+    "sequence_batch_size": 4,
+    "sae_batch_size": 2048,
+    "buffer_residues": 32768,
+    "checkpoint_shards": 25,
+    "milestone_every": 50000,
+    "log_every": 250,
+    "output_dir": "/mnt/d/dual_t5_workspace/interpretability_interplm_projection/runs/random_model_baseline_coverage_w10240_lr2e-4_l10.04",
+    "data_seed": 42,
+    "representation_shuffle_seed": 1701,
+    "no_resume": false
+  },
+  "elapsed_this_process_seconds": 53959.00897741318,
+  "test_accessed": false,
+  "latest_checkpoint": "/mnt/d/dual_t5_workspace/interpretability_interplm_projection/runs/random_model_baseline_coverage_w10240_lr2e-4_l10.04/latest.pt",
+  "logged_metric_points": 2000
+}

@@ -1,0 +1,1384 @@
+{
+  "status": "passed",
+  "scope": "CPU recomputation from archived counts, selected saved activations, frozen mention spans, labels, and PDB coordinates.",
+  "evidence_files_hash_verified": 7,
+  "arms": {
+    "projection_real": {
+      "count_table": "projection_real_counts.tsv",
+      "all_rows": 449,
+      "eligible_concepts": 335,
+      "non_residue_concepts": 224,
+      "mean_f1_335": 0.13032622916282988,
+      "mean_f1_224": 0.12052787308897835,
+      "maximum_saved_f1_error": 1.1102230246251565e-16
+    },
+    "projection_random": {
+      "count_table": "projection_random_counts.tsv",
+      "all_rows": 449,
+      "eligible_concepts": 335,
+      "non_residue_concepts": 224,
+      "mean_f1_335": 0.0895510425211077,
+      "mean_f1_224": 0.043806491729476,
+      "maximum_saved_f1_error": 1.1102230246251565e-16
+    },
+    "decoder_real": {
+      "count_table": "decoder_real_counts.tsv",
+      "all_rows": 335,
+      "eligible_concepts": 335,
+      "non_residue_concepts": 224,
+      "mean_f1_335": 0.49862244061062744,
+      "mean_f1_224": 0.5009297580021206,
+      "maximum_saved_f1_error": 2.220446049250313e-16
+    },
+    "decoder_random": {
+      "count_table": "decoder_random_counts.tsv",
+      "all_rows": 335,
+      "eligible_concepts": 335,
+      "non_residue_concepts": 224,
+      "mean_f1_335": 0.022116544400842576,
+      "mean_f1_224": 0.017294642682776973,
+      "maximum_saved_f1_error": 9.71445146547012e-17
+    }
+  },
+  "comparisons": {
+    "projection": {
+      "mean_difference": 0.07672138135950235,
+      "wilcoxon_statistic": 1447.0,
+      "wilcoxon_p_two_sided": 2.6079458152237453e-22,
+      "paired_rank_biserial": 0.8281064385839867,
+      "concept_bootstrap_95_percentile_ci": [
+        0.06262448371647136,
+        0.09182664178981782
+      ],
+      "bootstrap_replicates": 20000,
+      "bootstrap_seed": 42,
+      "bootstrap_scope": "New deterministic resampling over 224 concepts. Related concepts are treated as sampling units. This does not estimate training-seed variation."
+    },
+    "decoder": {
+      "mean_difference": 0.4836351153193435,
+      "wilcoxon_statistic": 11.0,
+      "wilcoxon_p_two_sided": 3.989938707314407e-37,
+      "paired_rank_biserial": 0.9990612732548216,
+      "concept_bootstrap_95_percentile_ci": [
+        0.4473343418480772,
+        0.5192973981267551
+      ],
+      "bootstrap_replicates": 20000,
+      "bootstrap_seed": 42,
+      "bootstrap_scope": "New deterministic resampling over 224 concepts. Related concepts are treated as sampling units. This does not estimate training-seed variation."
+    }
+  },
+  "kinase": {
+    "feature": 6919,
+    "positive_proteins": 72,
+    "negative_proteins": 20825,
+    "auc": 0.9874703214619182,
+    "positive_proteins_with_mentions": 68,
+    "peak_in_phrase_union": 68,
+    "median_ranked_example": {
+      "accession": "P00540",
+      "tokens": 159,
+      "peak_token_index_zero_based": 11,
+      "peak_activation": 0.89404296875,
+      "phrase_spans_half_open": [
+        [
+          5,
+          13
+        ],
+        [
+          14,
+          23
+        ]
+      ],
+      "peak_in_phrase_union": true
+    },
+    "cases": [
+      {
+        "accession": "P73577",
+        "tokens": 24,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.8447265625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q9I958",
+        "tokens": 379,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.9013671875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q9UQY9",
+        "tokens": 131,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.96875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q8N5S9",
+        "tokens": 448,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.88134765625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P28523",
+        "tokens": 159,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.84716796875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P08181",
+        "tokens": 155,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.84716796875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P38991",
+        "tokens": 251,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 1.017578125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P68400",
+        "tokens": 421,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.86181640625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            43,
+            57
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q8NER5",
+        "tokens": 294,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.85791015625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q8NEV1",
+        "tokens": 421,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.86669921875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            43,
+            57
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P43068",
+        "tokens": 313,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.974609375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q9FM85",
+        "tokens": 233,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.9267578125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q09595",
+        "tokens": 95,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.90869140625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P51567",
+        "tokens": 157,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.93310546875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P34892",
+        "tokens": 129,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.9541015625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P36615",
+        "tokens": 143,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.79296875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q9LT38",
+        "tokens": 185,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.93505859375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            16,
+            25
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q3SX21",
+        "tokens": 427,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.7607421875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q9DGD3",
+        "tokens": 492,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.82861328125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q5UPZ2",
+        "tokens": 95,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.888671875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "O22932",
+        "tokens": 249,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.94873046875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q8WU08",
+        "tokens": 95,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.96826171875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q4KSH7",
+        "tokens": 502,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.94580078125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            16,
+            25
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q9FFH8",
+        "tokens": 161,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.7822265625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q63562",
+        "tokens": 163,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.95263671875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q00772",
+        "tokens": 351,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.91064453125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q93VK0",
+        "tokens": 242,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.7822265625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P24100",
+        "tokens": 511,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.8818359375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q5R754",
+        "tokens": 130,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.91796875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q336M2",
+        "tokens": 156,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.73876953125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P26696",
+        "tokens": 511,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.923828125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q06098",
+        "tokens": 164,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.91455078125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            28,
+            41
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P28567",
+        "tokens": 142,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.689453125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P0CP68",
+        "tokens": 342,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.87548828125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q496M5",
+        "tokens": 210,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.7734375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            36,
+            50
+          ],
+          [
+            130,
+            137
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "O00141",
+        "tokens": 511,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.9462890625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            16,
+            25
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P48729",
+        "tokens": 492,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.85888671875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q95YH0",
+        "tokens": 305,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.90234375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P42685",
+        "tokens": 224,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.9794921875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            34,
+            46
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P31750",
+        "tokens": 511,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.90234375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            16,
+            25
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q89121",
+        "tokens": 147,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.85009765625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q9BWU1",
+        "tokens": 316,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.90771484375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q3UMW7",
+        "tokens": 511,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.91748046875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            33,
+            47
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q21307",
+        "tokens": 511,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.94677734375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            16,
+            25
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "A0A5B9GBF0",
+        "tokens": 247,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.89501953125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P36507",
+        "tokens": 446,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.87646484375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            16,
+            25
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "O35942",
+        "tokens": 511,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.75634765625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P67828",
+        "tokens": 492,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.85595703125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q7TNZ6",
+        "tokens": 252,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.88037109375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            234,
+            241
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "A2YCH5",
+        "tokens": 156,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.8740234375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P40236",
+        "tokens": 143,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.9462890625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q04899",
+        "tokens": 163,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.8408203125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "O65554",
+        "tokens": 233,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.8564453125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P54685",
+        "tokens": 211,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.81884765625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q8IU85",
+        "tokens": 442,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.9296875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "O13147",
+        "tokens": 405,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.8876953125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q556Y4",
+        "tokens": 161,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.80126953125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q683C9",
+        "tokens": 268,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.9599609375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q9NB31",
+        "tokens": 193,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.98828125,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            16,
+            25
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "P00540",
+        "tokens": 159,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.89404296875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q7YRC6",
+        "tokens": 451,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.98388671875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "F4I3M3",
+        "tokens": 319,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.88818359375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q68Y49",
+        "tokens": 233,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.91748046875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q9WVS7",
+        "tokens": 432,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.8779296875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            16,
+            25
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q6A1A2",
+        "tokens": 256,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.91796875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            16,
+            25
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q7XKA8",
+        "tokens": 212,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.9052734375,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q9SFT7",
+        "tokens": 125,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.8447265625,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "peak_in_phrase_union": true
+      },
+      {
+        "accession": "Q9JHU3",
+        "tokens": 264,
+        "peak_token_index_zero_based": 11,
+        "peak_activation": 0.87451171875,
+        "phrase_spans_half_open": [
+          [
+            5,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "peak_in_phrase_union": true
+      }
+    ]
+  },
+  "geometry": {
+    "Q9SUV6": {
+      "annotated_cysteines": [
+        46,
+        57,
+        69,
+        70,
+        83,
+        85,
+        106,
+        114
+      ],
+      "short_predicted_contacts": [
+        {
+          "residues": [
+            46,
+            83
+          ],
+          "sulfur_distance_angstrom": 2.0106839632324123,
+          "matches_annotated_pair": false
+        },
+        {
+          "residues": [
+            57,
+            69
+          ],
+          "sulfur_distance_angstrom": 2.0187533281706314,
+          "matches_annotated_pair": true
+        },
+        {
+          "residues": [
+            70,
+            106
+          ],
+          "sulfur_distance_angstrom": 2.043336976614479,
+          "matches_annotated_pair": true
+        },
+        {
+          "residues": [
+            85,
+            114
+          ],
+          "sulfur_distance_angstrom": 2.028227551336388,
+          "matches_annotated_pair": false
+        }
+      ],
+      "annotated_pair_distances": [
+        {
+          "residues": [
+            46,
+            85
+          ],
+          "sulfur_distance_angstrom": 9.746114405238634
+        },
+        {
+          "residues": [
+            57,
+            69
+          ],
+          "sulfur_distance_angstrom": 2.0187533281706314
+        },
+        {
+          "residues": [
+            70,
+            106
+          ],
+          "sulfur_distance_angstrom": 2.043336976614479
+        },
+        {
+          "residues": [
+            83,
+            114
+          ],
+          "sulfur_distance_angstrom": 10.783908428765518
+        }
+      ],
+      "short_contacts_matching_annotated_pairs": 2
+    },
+    "Q0JB88": {
+      "putative_sites": [
+        {
+          "label": "A",
+          "ligand_residues": [
+            146,
+            149,
+            205,
+            208
+          ],
+          "sulfur_centroid_distances_angstrom": [
+            2.2035181670456003,
+            2.2424774943129275,
+            2.3896080876369683,
+            2.278272440359142
+          ]
+        },
+        {
+          "label": "B",
+          "ligand_residues": [
+            162,
+            165,
+            189,
+            192
+          ],
+          "sulfur_centroid_distances_angstrom": [
+            2.1743181977346357,
+            2.2283703967249275,
+            2.3773140568717452,
+            2.2585068352785616
+          ]
+        }
+      ],
+      "centre_definition": "arithmetic centroid of four sulfur atoms"
+    }
+  }
+}

@@ -1,0 +1,1458 @@
+[
+  {
+    "accession": "P73577",
+    "source_chunk": "chunks/input_0000.npz",
+    "source_row": 387,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q9I958",
+    "source_chunk": "chunks/input_0001.npz",
+    "source_row": 6,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q9UQY9",
+    "source_chunk": "chunks/input_0001.npz",
+    "source_row": 69,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q8N5S9",
+    "source_chunk": "chunks/input_0001.npz",
+    "source_row": 440,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P28523",
+    "source_chunk": "chunks/input_0002.npz",
+    "source_row": 79,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P08181",
+    "source_chunk": "chunks/input_0004.npz",
+    "source_row": 236,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P38991",
+    "source_chunk": "chunks/input_0005.npz",
+    "source_row": 29,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P68400",
+    "source_chunk": "chunks/input_0005.npz",
+    "source_row": 107,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      },
+      {
+        "start": 43,
+        "end": 57,
+        "phrase": "serine/threonine-protein kinase",
+        "matched_text": "serine/threonine-protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q8NER5",
+    "source_chunk": "chunks/input_0006.npz",
+    "source_row": 119,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q8NEV1",
+    "source_chunk": "chunks/input_0006.npz",
+    "source_row": 224,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      },
+      {
+        "start": 43,
+        "end": 57,
+        "phrase": "serine/threonine-protein kinase",
+        "matched_text": "serine/threonine-protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P43068",
+    "source_chunk": "chunks/input_0007.npz",
+    "source_row": 314,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q9FM85",
+    "source_chunk": "chunks/input_0008.npz",
+    "source_row": 12,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q09595",
+    "source_chunk": "chunks/input_0008.npz",
+    "source_row": 257,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P51567",
+    "source_chunk": "chunks/input_0008.npz",
+    "source_row": 276,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P34892",
+    "source_chunk": "chunks/input_0009.npz",
+    "source_row": 119,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P36615",
+    "source_chunk": "chunks/input_0009.npz",
+    "source_row": 226,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q9LT38",
+    "source_chunk": "chunks/input_0012.npz",
+    "source_row": 152,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q3SX21",
+    "source_chunk": "chunks/input_0012.npz",
+    "source_row": 403,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q9DGD3",
+    "source_chunk": "chunks/input_0012.npz",
+    "source_row": 447,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q5UPZ2",
+    "source_chunk": "chunks/input_0012.npz",
+    "source_row": 451,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "O22932",
+    "source_chunk": "chunks/input_0013.npz",
+    "source_row": 17,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q8WU08",
+    "source_chunk": "chunks/input_0013.npz",
+    "source_row": 49,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q4KSH7",
+    "source_chunk": "chunks/input_0014.npz",
+    "source_row": 80,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q9FFH8",
+    "source_chunk": "chunks/input_0015.npz",
+    "source_row": 9,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q63562",
+    "source_chunk": "chunks/input_0015.npz",
+    "source_row": 112,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q00772",
+    "source_chunk": "chunks/input_0015.npz",
+    "source_row": 198,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q93VK0",
+    "source_chunk": "chunks/input_0015.npz",
+    "source_row": 319,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P24100",
+    "source_chunk": "chunks/input_0016.npz",
+    "source_row": 56,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q5R754",
+    "source_chunk": "chunks/input_0018.npz",
+    "source_row": 264,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q336M2",
+    "source_chunk": "chunks/input_0019.npz",
+    "source_row": 162,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P26696",
+    "source_chunk": "chunks/input_0019.npz",
+    "source_row": 428,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q06098",
+    "source_chunk": "chunks/input_0019.npz",
+    "source_row": 437,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      },
+      {
+        "start": 28,
+        "end": 41,
+        "phrase": "serine/threonine protein kinase",
+        "matched_text": "serine/threonine protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P28567",
+    "source_chunk": "chunks/input_0020.npz",
+    "source_row": 24,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P0CP68",
+    "source_chunk": "chunks/input_0020.npz",
+    "source_row": 42,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q496M5",
+    "source_chunk": "chunks/input_0023.npz",
+    "source_row": 35,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      },
+      {
+        "start": 36,
+        "end": 50,
+        "phrase": "serine/threonine-protein kinase",
+        "matched_text": "serine/threonine-protein kinase",
+        "uncertain": false
+      },
+      {
+        "start": 130,
+        "end": 137,
+        "phrase": "protein kinase domain",
+        "matched_text": "protein kinase domain",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "O00141",
+    "source_chunk": "chunks/input_0024.npz",
+    "source_row": 123,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P48729",
+    "source_chunk": "chunks/input_0024.npz",
+    "source_row": 264,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q95YH0",
+    "source_chunk": "chunks/input_0025.npz",
+    "source_row": 201,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P42685",
+    "source_chunk": "chunks/input_0026.npz",
+    "source_row": 129,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 34,
+        "end": 46,
+        "phrase": "tyrosine-protein kinase",
+        "matched_text": "tyrosine-protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P31750",
+    "source_chunk": "chunks/input_0026.npz",
+    "source_row": 184,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q89121",
+    "source_chunk": "chunks/input_0027.npz",
+    "source_row": 29,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q9BWU1",
+    "source_chunk": "chunks/input_0027.npz",
+    "source_row": 347,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q3UMW7",
+    "source_chunk": "chunks/input_0028.npz",
+    "source_row": 100,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      },
+      {
+        "start": 33,
+        "end": 47,
+        "phrase": "serine/threonine-protein kinase",
+        "matched_text": "serine/threonine-protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q21307",
+    "source_chunk": "chunks/input_0028.npz",
+    "source_row": 447,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "A0A5B9GBF0",
+    "source_chunk": "chunks/input_0029.npz",
+    "source_row": 116,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P36507",
+    "source_chunk": "chunks/input_0029.npz",
+    "source_row": 117,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "O35942",
+    "source_chunk": "chunks/input_0030.npz",
+    "source_row": 40,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P67828",
+    "source_chunk": "chunks/input_0031.npz",
+    "source_row": 72,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q7TNZ6",
+    "source_chunk": "chunks/input_0033.npz",
+    "source_row": 92,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      },
+      {
+        "start": 234,
+        "end": 241,
+        "phrase": "protein kinase domain",
+        "matched_text": "protein kinase domain",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "A2YCH5",
+    "source_chunk": "chunks/input_0033.npz",
+    "source_row": 423,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P40236",
+    "source_chunk": "chunks/input_0034.npz",
+    "source_row": 71,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q04899",
+    "source_chunk": "chunks/input_0034.npz",
+    "source_row": 268,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "O65554",
+    "source_chunk": "chunks/input_0034.npz",
+    "source_row": 389,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P54685",
+    "source_chunk": "chunks/input_0034.npz",
+    "source_row": 478,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q8IU85",
+    "source_chunk": "chunks/input_0035.npz",
+    "source_row": 189,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "O13147",
+    "source_chunk": "chunks/input_0035.npz",
+    "source_row": 202,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q556Y4",
+    "source_chunk": "chunks/input_0036.npz",
+    "source_row": 387,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q683C9",
+    "source_chunk": "chunks/input_0038.npz",
+    "source_row": 128,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q9NB31",
+    "source_chunk": "chunks/input_0038.npz",
+    "source_row": 166,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "P00540",
+    "source_chunk": "chunks/input_0039.npz",
+    "source_row": 175,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q7YRC6",
+    "source_chunk": "chunks/input_0039.npz",
+    "source_row": 217,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "F4I3M3",
+    "source_chunk": "chunks/input_0039.npz",
+    "source_row": 476,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q68Y49",
+    "source_chunk": "chunks/input_0040.npz",
+    "source_row": 86,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q9WVS7",
+    "source_chunk": "chunks/input_0045.npz",
+    "source_row": 10,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q6A1A2",
+    "source_chunk": "chunks/input_0045.npz",
+    "source_row": 307,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q7XKA8",
+    "source_chunk": "chunks/input_0046.npz",
+    "source_row": 257,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q9SFT7",
+    "source_chunk": "chunks/input_0047.npz",
+    "source_row": 112,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  },
+  {
+    "accession": "Q9JHU3",
+    "source_chunk": "chunks/input_0047.npz",
+    "source_row": 221,
+    "matches": [
+      {
+        "start": 5,
+        "end": 13,
+        "phrase": "protein kinase superfamily",
+        "matched_text": "protein kinase superfamily",
+        "uncertain": false
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "phrase": "Ser/Thr protein kinase",
+        "matched_text": "Ser/Thr protein kinase",
+        "uncertain": false
+      }
+    ]
+  }
+]

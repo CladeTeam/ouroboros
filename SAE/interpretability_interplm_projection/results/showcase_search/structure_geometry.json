@@ -1,0 +1,257 @@
+{
+  "disulfide": {
+    "entry": "Q9SUV6",
+    "chains": 4,
+    "annotated_pairs": 14,
+    "formed_pairs": 14,
+    "annotated_and_formed": 12,
+    "median_ss_formed": 2.020769768627761,
+    "median_ss_other": 14.601169302490812,
+    "n_other_pairs": 89,
+    "mannwhitney_u": 0.0,
+    "mannwhitney_p": 1.04676401866461e-09,
+    "median_gap_formed": 19.5,
+    "pairs_Q9SUV6": [
+      {
+        "a": 46,
+        "b": 83,
+        "ss": 2.0106839632324123,
+        "gap": 37,
+        "annotated": false,
+        "formed": true
+      },
+      {
+        "a": 46,
+        "b": 85,
+        "ss": 9.746114405238632,
+        "gap": 39,
+        "annotated": true,
+        "formed": false
+      },
+      {
+        "a": 57,
+        "b": 69,
+        "ss": 2.018753328170632,
+        "gap": 12,
+        "annotated": true,
+        "formed": true
+      },
+      {
+        "a": 70,
+        "b": 106,
+        "ss": 2.043336976614479,
+        "gap": 36,
+        "annotated": true,
+        "formed": true
+      },
+      {
+        "a": 83,
+        "b": 114,
+        "ss": 10.783908428765518,
+        "gap": 31,
+        "annotated": true,
+        "formed": false
+      },
+      {
+        "a": 85,
+        "b": 114,
+        "ss": 2.028227551336388,
+        "gap": 29,
+        "annotated": false,
+        "formed": true
+      }
+    ]
+  },
+  "ring": {
+    "entry": "Q923T7",
+    "sites": [
+      {
+        "label": "I",
+        "ligands": [
+          {
+            "resnum": 29,
+            "atom": "SG",
+            "to_centre": 2.5363245306939683
+          },
+          {
+            "resnum": 32,
+            "atom": "SG",
+            "to_centre": 2.2938708823732914
+          },
+          {
+            "resnum": 49,
+            "atom": "SG",
+            "to_centre": 2.4020479023116943
+          },
+          {
+            "resnum": 52,
+            "atom": "SG",
+            "to_centre": 2.5979910748499497
+          }
+        ],
+        "centre": [
+          13.073,
+          32.54675,
+          -45.36425
+        ],
+        "to_centre_min": 2.2938708823732914,
+        "to_centre_max": 2.5979910748499497,
+        "pairwise_min": 3.7557376106432154,
+        "pairwise_max": 4.351308998450925
+      },
+      {
+        "label": "II",
+        "ligands": [
+          {
+            "resnum": 44,
+            "atom": "SG",
+            "to_centre": 2.075161800920598
+          },
+          {
+            "resnum": 46,
+            "atom": "ND1",
+            "to_centre": 2.2075924669195626
+          },
+          {
+            "resnum": 77,
+            "atom": "SG",
+            "to_centre": 2.3244613354495685
+          },
+          {
+            "resnum": 80,
+            "atom": "SG",
+            "to_centre": 2.110459784028116
+          }
+        ],
+        "centre": [
+          8.5235,
+          42.064,
+          -35.7875
+        ],
+        "to_centre_min": 2.075161800920598,
+        "to_centre_max": 2.3244613354495685,
+        "pairwise_min": 3.397153808705164,
+        "pairwise_max": 3.900154612319875
+      }
+    ],
+    "free_cysteines": [
+      {
+        "resnum": 56,
+        "to_site_I": 8.471836850707172,
+        "to_site_II": 11.867494996839053
+      },
+      {
+        "resnum": 73,
+        "to_site_I": 20.67304497709517,
+        "to_site_II": 14.774973688639855
+      }
+    ],
+    "site_centre_separation": 14.24746076937922
+  },
+  "crtype": {
+    "entry": "Q0JB88",
+    "sites": [
+      {
+        "label": "A",
+        "ligands": [
+          {
+            "resnum": 146,
+            "atom": "SG",
+            "to_centre": 2.2035181670456003
+          },
+          {
+            "resnum": 149,
+            "atom": "SG",
+            "to_centre": 2.2424774943129275
+          },
+          {
+            "resnum": 205,
+            "atom": "SG",
+            "to_centre": 2.3896080876369683
+          },
+          {
+            "resnum": 208,
+            "atom": "SG",
+            "to_centre": 2.278272440359142
+          }
+        ],
+        "centre": [
+          36.3555,
+          3.339,
+          -18.45775
+        ],
+        "to_centre_min": 2.2035181670456003,
+        "to_centre_max": 2.3896080876369683,
+        "pairwise_min": 3.5100713667958376,
+        "pairwise_max": 3.9736951317382143
+      },
+      {
+        "label": "B",
+        "ligands": [
+          {
+            "resnum": 162,
+            "atom": "SG",
+            "to_centre": 2.1743181977346357
+          },
+          {
+            "resnum": 165,
+            "atom": "SG",
+            "to_centre": 2.2283703967249275
+          },
+          {
+            "resnum": 189,
+            "atom": "SG",
+            "to_centre": 2.3773140568717452
+          },
+          {
+            "resnum": 192,
+            "atom": "SG",
+            "to_centre": 2.2585068352785616
+          }
+        ],
+        "centre": [
+          37.65025,
+          -11.298,
+          -32.70025
+        ],
+        "to_centre_min": 2.1743181977346357,
+        "to_centre_max": 2.3773140568717452,
+        "pairwise_min": 3.430328847209839,
+        "pairwise_max": 3.963851914489238
+      }
+    ],
+    "motifs": {
+      "M1": {
+        "first": 146,
+        "second": 149,
+        "sg_sg": 3.5100713667958376
+      },
+      "M2": {
+        "first": 162,
+        "second": 165,
+        "sg_sg": 3.430328847209839
+      },
+      "M3": {
+        "first": 189,
+        "second": 192,
+        "sg_sg": 3.726327682853451
+      },
+      "M4": {
+        "first": 205,
+        "second": 208,
+        "sg_sg": 3.7886290396395372
+      }
+    },
+    "site_centre_separation": 20.4637961486255,
+    "pairing": {
+      "A": [
+        "M1",
+        "M4"
+      ],
+      "B": [
+        "M2",
+        "M3"
+      ]
+    }
+  }
+}

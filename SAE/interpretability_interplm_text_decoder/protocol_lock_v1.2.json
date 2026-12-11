@@ -1,0 +1,19 @@
+{
+  "status": "frozen_for_candidate_screen",
+  "protocol_version": "v1.2.0",
+  "frozen_date": "2026-09-12",
+  "sae_layer": 24,
+  "representation": "text_decoder.decoder.block[23] output before final normalization",
+  "protocol_sha256": "e360bc39de5acc9b8945b1008552d184a3d6b17b7766b3f632bdee1d00b83663",
+  "generation_contract_sha256": "234eeeb2fbd9b6a60478f5135e8e6e11e7263131229e112f2add929e55b0bbf2",
+  "checkpoint_sha256": "f11f6295794d027e03d6844d5b6d685641ca04d3558536416663ffddaa0b4067",
+  "eligible_proteins": 4393928,
+  "generated_tokens_including_eos": 605943201,
+  "sae_eligible_content_states": 601705337,
+  "main_dictionary_size": 10240,
+  "main_candidates": 18,
+  "width_controls": 2,
+  "sae_seed": 17,
+  "mismatch_policy": "keep",
+  "test_accessed": false
+}

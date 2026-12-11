@@ -1,0 +1,43 @@
+{
+  "status": "frozen_before_random_self_nonpad_normalization",
+  "frozen_at_local_date": "2026-09-15",
+  "purpose": "Train the shuffled text-decoder Layer-24 SAE only on its own emitted non-PAD, non-EOS token positions.",
+  "test_accessed": false,
+  "trainer_sha256": "e27abd7bfb7da757734877cef7547fad40ad40171c13c76a6184ccb59c2af3eb",
+  "token_manifest_sha256": "149de29b8ea64494acfe95cc4798281188e764041151f8fd83ec70b669bdc322",
+  "checkpoint_sha256": "f11f6295794d027e03d6844d5b6d685641ca04d3558536416663ffddaa0b4067",
+  "decoder_fp16_fingerprint_sha256": "f2a5cbd07d942282827bf1040580e1b3a3872490958bb65516fbdc8689c926a4",
+  "corpus": {
+    "split": "train",
+    "source_proteins": 4393928,
+    "effective_proteins": 252450,
+    "all_pad_proteins_skipped_before_inference": 4141478,
+    "nonpad_states": 126940618,
+    "eos_states": 0,
+    "token_files": 8644,
+    "prefix_source": "shuffled decoder's own server-generated greedy prefixes"
+  },
+  "normalization": {
+    "sample_rule": "first 10000 effective proteins in authoritative accession-hash shard/chunk order",
+    "effective_proteins": 10000,
+    "center": "per-dimension arithmetic mean of retained Layer-24 states",
+    "scale": "sqrt(mean(per-dimension population variance))",
+    "fit_split": "train only"
+  },
+  "training": {
+    "layer": 24,
+    "activation_dim": 1024,
+    "dictionary_size": 10240,
+    "learning_rate": 0.0002,
+    "l1_penalty": 0.07,
+    "sae_seed": 17,
+    "warmup_steps": 1000,
+    "sae_batch_size": 2048,
+    "shuffle_buffer_tokens": 65536,
+    "epoch": 1,
+    "mask": "committed AND emitted_token != PAD AND emitted_token != EOS",
+    "mismatch_policy": "keep_and_count"
+  },
+  "representation": "decoder.block[23] output before final decoder normalization",
+  "scope_note": "This lock covers normalization, smoke testing, and the later full training run. Validation and test are excluded from SAE fitting. Full training is not authorized by this preparation step."
+}

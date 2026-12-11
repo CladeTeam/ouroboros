@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "run_name": "final_coverage_w10240_lr2e-4_l10.04",
+  "selection_lock_id": "06e98bbc4bbfecb81ec4f5dd35cf7cd9059fb73cca74f756927ab4dd593d9a45",
+  "selection_source": "full validation shards 0-24",
+  "evaluation_source": "one-shot test shards 25-49",
+  "selection_performed_on_test": false,
+  "normalization_source": "locked full-validation feature maxima",
+  "thresholds_changed_on_test": false,
+  "concept_eligibility_changed_on_test": false,
+  "test_proteins": 20897,
+  "test_residues": 5426950,
+  "concepts": 449,
+  "eligible_concepts": 335,
+  "eligible_non_aa_concepts": 224,
+  "unique_locked_features": 336,
+  "mean_test_f1": 0.13032622916282988,
+  "mean_test_f1_non_aa": 0.12052787308897835,
+  "mean_validation_f1": 0.18794050925843933,
+  "mean_validation_f1_non_aa": 0.19782071442023152,
+  "representation_randomization": {
+    "randomized": false,
+    "method": null,
+    "seed": null,
+    "tensors": 0,
+    "elements": 0
+  },
+  "test_accessed": true,
+  "result_sha256": "2d8842402104a7dae98dc1e1a3f027be3c9d32b1bea6565427c278ab3657ea3b"
+}

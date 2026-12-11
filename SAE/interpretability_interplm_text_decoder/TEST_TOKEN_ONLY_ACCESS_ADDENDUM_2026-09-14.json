@@ -1,0 +1,28 @@
+{
+  "status": "frozen_before_test_sequence_content_access",
+  "date_local": "2026-09-14 Asia/Shanghai",
+  "user_instruction": "Generate and save real-decoder test token IDs locally before the random self-prefix validation lock is ready.",
+  "revision_of_previous_boundary": "The earlier dual-arm protocol sealed all test access until both arms were locked. This user-requested addendum permits only real-model protein-only test-sequence token generation and token-corpus integrity checks now. It does not permit test labels, SAE feature scoring, concept F1, threshold tuning, or report-driven model choice before a subsequent explicit test-evaluation decision.",
+  "real_full_validation_lock_sha256": "943c918df200cffa363ccd8131d25e56d48d7fca01ad95e4fbebb470cbd87972",
+  "original_validation_protocol_sha256": "2fc32f5e7b912a34d2b5c21b6b81f3cf0034ea266168d336604725d4e1e6034c",
+  "random_self_training_protocol_sha256": "784136936d2c8f296dfdf7d5a63d17b45080d6920f4837cb063f607a3ca19fc4",
+  "allowed_test_inputs": [
+    "interplm_data/swissprot_50k_corrected/test.fasta (sequence and accession only)"
+  ],
+  "forbidden_until_later_test_evaluation": [
+    "test per-residue concept labels or annotations",
+    "test protein-level concept target cache",
+    "test SAE feature maxima or feature-concept F1",
+    "any test-based feature, threshold, normalization, checkpoint, or hyperparameter selection"
+  ],
+  "generation": {
+    "arm": "real trained decoder only",
+    "input": "protein sequence only, full 0 < length < 511, no truncation",
+    "decoding": "greedy autoregressive, max_length including start 512",
+    "device": "local RTX 5080",
+    "storage": "local token IDs, offsets, accession/normalized-sequence hashes, chunk hashes, configuration and manifest; no activation tensor"
+  },
+  "test_labels_accessed": false,
+  "test_biology_metrics_computed": false,
+  "test_feature_selection_performed": false
+}

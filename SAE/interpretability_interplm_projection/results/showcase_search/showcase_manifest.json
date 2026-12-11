@@ -1,0 +1,12 @@
+{
+  "selection_rule": {
+    "min_localized_proteins_per_concept": 2,
+    "min_threshold_positive_residues": 3,
+    "proteins_per_concept": 4,
+    "localization_q_cut": 0.05,
+    "localization_test": "one-sided exact binomial, positives inside the annotation vs the annotation's coverage of the chain, Benjamini-Hochberg over all 2,434 cases"
+  },
+  "concepts": 15,
+  "cases": 50,
+  "unique_structures": 47
+}

@@ -1,0 +1,13 @@
+{
+  "status": "frozen_before_random_self_locked_test_application",
+  "user_authorization": "2026-09-15 request to download completed random tokens and perform random-weight analysis",
+  "allow_test_sequence_replay": true,
+  "allow_test_label_access_after_feature_extraction": true,
+  "allow_test_feature_selection": false,
+  "evaluator_sha256": "e225d14c50deeaf42e8da384a7f3ff6b9d60fcc0ced2af689e0728409601c423",
+  "test_token_manifest_sha256": "5bd6d031310301e8cc446dc5184cda2e68c7cd2f671012eac5a873a006071d52",
+  "validation_lock_manifest_sha256": "8eb3306019146b30e50679d93ee98822b65d1c4a229f0019bb107c2b049c7d07",
+  "test_target_manifest_sha256": "d37d61a5fe78a5c74308cbb17386cd58d8a72f23f6d5008394f77a6ed85dc15d",
+  "random_decoder_fp16_fingerprint_sha256": "f2a5cbd07d942282827bf1040580e1b3a3872490958bb65516fbdc8689c926a4",
+  "test_token_proteins": 20897
+}

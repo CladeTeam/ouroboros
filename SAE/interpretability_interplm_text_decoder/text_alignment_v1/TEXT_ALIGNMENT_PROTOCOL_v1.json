@@ -1,0 +1,84 @@
+{
+  "status": "frozen_before_validation_text_decode",
+  "frozen_at_local_date": "2026-09-15",
+  "objective": "Establish token localization, generated-text-to-449-concept matching, and feature-to-text temporal alignment for the real Layer-24 decoder SAE.",
+  "endpoint_separation": {
+    "existing_endpoint": "protein-level maximum SAE activation versus official protein concept label",
+    "new_text_endpoint": "literal generated-token evidence for an official concept plus its temporal relationship to SAE activation",
+    "test_text_semantically_decoded_before_rule_lock": false,
+    "note": "Test token IDs were previously replayed numerically for the existing endpoint, but no test text or alias search is permitted before the text-rule lock."
+  },
+  "frozen_inputs": {
+    "official_449_sha256": "98d495a912dc0385501dd82f3f5daaaa8613785bdab6a1d043437f603aecf708",
+    "validation_token_manifest_sha256": "6103a1b0a2f174d64b1d7e747be2baf5520543a22b7c5c957807a501663420c7",
+    "test_token_manifest_sha256": "09453e1d70c6a625052c3e4c5896c5596c724c2e2e4d141f1eb1ef8cc6de681f",
+    "real_validation_feature_lock_manifest_sha256": "943c918df200cffa363ccd8131d25e56d48d7fca01ad95e4fbebb470cbd87972",
+    "real_validation_feature_lock_tsv_sha256": "77fbd1c7aeb86ea03176cdd6068b889fe47cb8c715bbe2dc8ab6f846fa157631",
+    "t5_spiece_model_sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+  },
+  "validation_partition": {
+    "algorithm": "sha256('text-alignment-v1|' + accession), unsigned big-endian integer modulo 5",
+    "mapping_development": "remainder 0 (approximately 20%); may be inspected to curate aliases and context rules",
+    "validation_evaluation": "remainders 1-4 (approximately 80%); rules are applied without changes",
+    "test": "not decoded until the complete 449-row rule table and matcher implementation are hash-locked"
+  },
+  "concept_rule_classes": {
+    "strict_lexical": "unambiguous canonical term; exact normalized phrase or morphology only",
+    "curated_alias": "finite, human-audited alias list; no open-ended semantic expansion",
+    "context_required": "a biochemical term counts only when an assertion/context template is also satisfied",
+    "not_text_evaluable": "the generated description cannot reliably establish the residue-level or catch-all label"
+  },
+  "matching": {
+    "primary_unit": "protein-concept",
+    "phrase_localization": "exact contiguous T5 token-ID subsequence for an accepted alias",
+    "case_and_spacing": "handled only by the frozen T5 tokenizer; no fuzzy matching",
+    "negation_window_tokens": 6,
+    "uncertainty_window_tokens": 6,
+    "negation_terms": ["no", "not", "without", "lacks", "lacking", "absent"],
+    "uncertainty_terms": ["possible", "possibly", "potential", "potentially", "putative", "probable", "predicted"],
+    "uncertainty_policy": "do not reject ordinary protein-annotation hedges; record them as a secondary flag",
+    "context_required_window_tokens": 12,
+    "threshold_operator": "literal rule match; no learned threshold and no test-time alias changes"
+  },
+  "high_value_feature_definition": {
+    "source": "validation-locked 335 feature-concept rows only",
+    "filters": [
+      "aa_level == false",
+      "validation F1 >= 0.65",
+      "validation positive proteins >= 10"
+    ],
+    "deduplication": "one Level-2 activation trace set per unique feature; retain every qualifying concept association",
+    "expected_from_frozen_lock": {
+      "concept_rows": 81,
+      "unique_features": 57
+    },
+    "case_selection": "for each feature, take top validation activations under a fixed deterministic ranking; never select cases by inspecting token alignment appearance"
+  },
+  "level2_outputs": {
+    "per_high_value_feature": [
+      "maximum-activation token index, ID, token piece and decoded token",
+      "20-token left and right context",
+      "complete generated text",
+      "full normalized feature activation curve",
+      "protein accession and official concept truth"
+    ]
+  },
+  "level4_windows": {
+    "pre_phrase": "10 tokens immediately before accepted phrase start",
+    "during_phrase": "accepted phrase token span",
+    "post_phrase": "10 tokens immediately after accepted phrase end",
+    "background": "all other non-special generated tokens in the same protein",
+    "relative_peak_bins": ["before", "phrase", "after", "elsewhere"],
+    "comparisons": [
+      "correct mention versus omission among concept-positive proteins",
+      "phrase span versus within-protein background",
+      "activation peak location relative to phrase",
+      "activation persistence after phrase"
+    ]
+  },
+  "test_policy": {
+    "selection": "none",
+    "allowed_after_lock": "apply frozen aliases, context rules, feature IDs, activation normalization, case-selection rule and temporal windows",
+    "forbidden": "adding aliases, changing context templates, changing high-value features, changing windows, or choosing favorable test examples"
+  }
+}

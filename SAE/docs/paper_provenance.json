@@ -1,0 +1,14 @@
+{
+  "archive_name": "Nature_2026_Ouroboros (9).zip",
+  "archive_sha256": "b6fba00746d68de836c7a4b1556c1a8945229ba09f1499d6341019694c821a21",
+  "primary_sections": [
+    {
+      "member": "sections/G-5.tex",
+      "sha256": "d2684b15a06bd8cb2ec6c39942ced057e06d2d0699f9b4da04a837f6ea9bc0ea"
+    },
+    {
+      "member": "sections/I-method.tex",
+      "sha256": "af9f2cc89e817f18d5420aee79ec5efb8cbee2d7e2e3fb5f4e90e2c50d6e107d"
+    }
+  ]
+}

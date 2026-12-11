@@ -1,0 +1,684 @@
+{
+  "date": "2026-12-11",
+  "preservation": "byte-identical original source and selected evidence",
+  "files": [
+    {
+      "path": "dual_training_t5/t5config.json",
+      "source": "D:\\dual_t5_workspace\\dual_training_t5\\t5config.json",
+      "bytes": 1337,
+      "sha256": "592a4ba68e7a226b635ec4099a41797cc63dedc7e5088980b6b42ec443555703"
+    },
+    {
+      "path": "dual_training_t5/t5config_large.json",
+      "source": "D:\\dual_t5_workspace\\dual_training_t5\\t5config_large.json",
+      "bytes": 1236,
+      "sha256": "960f44ca0a157454a69dbe9f5ae8e0af2e6e93b0090f281ef603d1476dee70ff"
+    },
+    {
+      "path": "dual_training_t5/utils/dual_model.py",
+      "source": "D:\\dual_t5_workspace\\dual_training_t5\\utils\\dual_model.py",
+      "bytes": 31544,
+      "sha256": "fa27d277c622b0b735ee22293f44baa8bb10b98aef9fa30acc7c31e2b6ad73b9"
+    },
+    {
+      "path": "dual_training_t5/utils/share_weight.py",
+      "source": "D:\\dual_t5_workspace\\dual_training_t5\\utils\\share_weight.py",
+      "bytes": 11351,
+      "sha256": "83eccd71879ea3fdc1f44a06dbe9562b35196d0a844bc93fea9bdc1b0bb92f04"
+    },
+    {
+      "path": "interpretability_interplm_projection/analyze_selection.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\analyze_selection.py",
+      "bytes": 3139,
+      "sha256": "1e21daa8d4c56dc4c0cd020d15c60ae71a24ceae8ae995697bcc44a9d54b50dc"
+    },
+    {
+      "path": "interpretability_interplm_projection/audit_locked_evaluator.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\audit_locked_evaluator.py",
+      "bytes": 4549,
+      "sha256": "f972502ccc10e6cf603b01abf70451dbe9344f9ccc65a1a8cd1a0b4ba2910c3f"
+    },
+    {
+      "path": "interpretability_interplm_projection/build_test_cache.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\build_test_cache.py",
+      "bytes": 7772,
+      "sha256": "cad9a6f2ab7e3e79a745010071162d44f019e239282971525d2710ed3666c2bb"
+    },
+    {
+      "path": "interpretability_interplm_projection/build_validation_cache.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\build_validation_cache.py",
+      "bytes": 6828,
+      "sha256": "3af44ed1d482bbf40f46c1801d84e75c2fb7ba9411f7779775800db9aa316976"
+    },
+    {
+      "path": "interpretability_interplm_projection/compare_full_validation_real_random.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\compare_full_validation_real_random.py",
+      "bytes": 12256,
+      "sha256": "74e0aa9925c04d79b29e3152498f1b7926b0fd269003de66305b6a71dd2c4dc5"
+    },
+    {
+      "path": "interpretability_interplm_projection/compare_locked_test.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\compare_locked_test.py",
+      "bytes": 10431,
+      "sha256": "78d2a44397e66bc6af0c260c0140a6c71f036b3a9457d1f8e2d420a46a26b0f6"
+    },
+    {
+      "path": "interpretability_interplm_projection/evaluate_locked_test.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\evaluate_locked_test.py",
+      "bytes": 11063,
+      "sha256": "474ea6164eec971fd051e95316327ded535fa8d7ea21b0112083270798822f8f"
+    },
+    {
+      "path": "interpretability_interplm_projection/evaluate_validation20.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\evaluate_validation20.py",
+      "bytes": 11702,
+      "sha256": "0c29b75665308823ba33f3a2f06c175048bcda1cff45c615a6a4f3f6cb934b0d"
+    },
+    {
+      "path": "interpretability_interplm_projection/freeze_validation_selection.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\freeze_validation_selection.py",
+      "bytes": 6484,
+      "sha256": "896d7fb04864850f88eb77eb3c50c63d384fa71572351a9bb86dbea7d3a838c4"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/locked_test/random_seed1701/locked_test_concepts.tsv",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\locked_test\\random_seed1701\\locked_test_concepts.tsv",
+      "bytes": 80805,
+      "sha256": "11ef1a873ed6e1c0cf459389dd1abf79bf039eb5f52c43f698fadcf6ee2fed89"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/locked_test/random_seed1701/manifest.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\locked_test\\random_seed1701\\manifest.json",
+      "bytes": 1170,
+      "sha256": "5fef4ed25f68398bb143671180dc0855770ee35f122e8dc2e643434b634bcc29"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/locked_test/real/locked_test_concepts.tsv",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\locked_test\\real\\locked_test_concepts.tsv",
+      "bytes": 83867,
+      "sha256": "2d8842402104a7dae98dc1e1a3f027be3c9d32b1bea6565427c278ab3657ea3b"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/locked_test/real/manifest.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\locked_test\\real\\manifest.json",
+      "bytes": 1073,
+      "sha256": "9fd3c0cdb3bcc8726ac8b4378d51b1409364c5a5a0cf3ac4c99754e13aab283a"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/showcase_search/candidate_concepts.tsv",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\showcase_search\\candidate_concepts.tsv",
+      "bytes": 26933,
+      "sha256": "91b83db4d3b2e8df38b0f72b4de5edb99bb314c4bc40158f6b1072849bb966fd"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/showcase_search/disulfide_SS_distances.tsv",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\showcase_search\\disulfide_SS_distances.tsv",
+      "bytes": 4415,
+      "sha256": "05a90286a59ae3f9bdc03be06eb47a87f2f5ff242c241b9100becafbc24a610b"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/showcase_search/disulfide_bond_table.tsv",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\showcase_search\\disulfide_bond_table.tsv",
+      "bytes": 1109,
+      "sha256": "19575680b6ced898a70f3541bc76812b00ef5bbe8cccc575298c0ec7b6a0f5ea"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/showcase_search/final_veilBlue/renders/camera_records.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\showcase_search\\final_veilBlue\\renders\\camera_records.json",
+      "bytes": 12301,
+      "sha256": "35db5989bfcc09175b847c5031bec84a7d3d60cad062a8f5e0e6f40851e0a907"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/showcase_search/showcase_manifest.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\showcase_search\\showcase_manifest.json",
+      "bytes": 407,
+      "sha256": "ff0644188a55b1d9cda827ed79e317b3e3f1be60cf4453871a2c1829b6590f3c"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/showcase_search/showcase_selection.tsv",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\showcase_search\\showcase_selection.tsv",
+      "bytes": 34573,
+      "sha256": "179b8f6f89dde16d2787d9ce30a1f08c920b931d7e2486e62a6702ccc765b27e"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/showcase_search/struct_panels/camera_records.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\showcase_search\\struct_panels\\camera_records.json",
+      "bytes": 14376,
+      "sha256": "9e08a37b81dfb877e63c6491f9340777c4efe41ac6dc806021c3cf056ba45d54"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/showcase_search/structure_geometry.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\showcase_search\\structure_geometry.json",
+      "bytes": 5635,
+      "sha256": "b4f461977795a02067495f277d1aafead4540c2b8c9a120aea75e2fcc776c3e7"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/showcase_search/structures/Q0JB88.pdb",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\showcase_search\\structures\\Q0JB88.pdb",
+      "bytes": 269327,
+      "sha256": "1218248c4c2659ffa5cef0f37e21b99610f64fede7260d49e42e399e1681718f"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/showcase_search/structures/Q923T7.pdb",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\showcase_search\\structures\\Q923T7.pdb",
+      "bytes": 325379,
+      "sha256": "560e309d3a0d49e4d088b004174b26a50be5d9530c3a6a2f39ce772ec8803898"
+    },
+    {
+      "path": "interpretability_interplm_projection/results/showcase_search/structures/Q9SUV6.pdb",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\showcase_search\\structures\\Q9SUV6.pdb",
+      "bytes": 85603,
+      "sha256": "0f5a5d56eaee86bfe911aa8d089ce69694bb81c77b882addd1cdd5cedcd91b9d"
+    },
+    {
+      "path": "interpretability_interplm_projection/runs/final_coverage_w10240_lr2e-4_l10.04/manifest.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\runs\\final_coverage_w10240_lr2e-4_l10.04\\manifest.json",
+      "bytes": 1234,
+      "sha256": "53307e286c9a700f2445f0606a899bb9aaa7b964e7f96627f47ab9cf0fa40fc5"
+    },
+    {
+      "path": "interpretability_interplm_projection/runs/final_coverage_w10240_lr2e-4_l10.04/metrics.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\runs\\final_coverage_w10240_lr2e-4_l10.04\\metrics.json",
+      "bytes": 460390,
+      "sha256": "2ecc830dcab5ce7637d5fc5a95eca6a4f16ba70d10e2166980358f58d486fd25"
+    },
+    {
+      "path": "interpretability_interplm_projection/runs/random_model_baseline_coverage_w10240_lr2e-4_l10.04/manifest.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\runs\\random_model_baseline_coverage_w10240_lr2e-4_l10.04\\manifest.json",
+      "bytes": 1306,
+      "sha256": "715cb3370306740f31f313787886efc46ae2305d743c853c2774301fdade3a0b"
+    },
+    {
+      "path": "interpretability_interplm_projection/runs/random_model_baseline_coverage_w10240_lr2e-4_l10.04/metrics.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\runs\\random_model_baseline_coverage_w10240_lr2e-4_l10.04\\metrics.json",
+      "bytes": 459122,
+      "sha256": "a1e6450e286ecca966d889a1aae407e58107e6998fe6515381132119d6c4f64c"
+    },
+    {
+      "path": "interpretability_interplm_projection/selection_locks/random_seed1701/lock_manifest.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\selection_locks\\random_seed1701\\lock_manifest.json",
+      "bytes": 2328,
+      "sha256": "e26b8bd6e8f34c8ee924a7c7bcdc06a906f77b24e94494d5d253d29605a751d0"
+    },
+    {
+      "path": "interpretability_interplm_projection/selection_locks/random_seed1701/locked_feature_concept_threshold.tsv",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\selection_locks\\random_seed1701\\locked_feature_concept_threshold.tsv",
+      "bytes": 53452,
+      "sha256": "2312695082a9369490e7435c29567fac32f96a26aa26e8de504f87578075a8f8"
+    },
+    {
+      "path": "interpretability_interplm_projection/selection_locks/random_seed1701/validation_feature_maxima.npy",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\selection_locks\\random_seed1701\\validation_feature_maxima.npy",
+      "bytes": 41088,
+      "sha256": "87b0f4e39c14f897fe4e30475903390ee9bcd1b30abdcde4ffd0bedb1553588f"
+    },
+    {
+      "path": "interpretability_interplm_projection/selection_locks/real/lock_manifest.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\selection_locks\\real\\lock_manifest.json",
+      "bytes": 2227,
+      "sha256": "7e943500aa7f004b16c41ac4c5b58c1e424bbb75de0c9d05beba50d2d3cef39f"
+    },
+    {
+      "path": "interpretability_interplm_projection/selection_locks/real/locked_feature_concept_threshold.tsv",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\selection_locks\\real\\locked_feature_concept_threshold.tsv",
+      "bytes": 53112,
+      "sha256": "f3c1d806b4aa18b323b508314ed9584a1fde9ed9f794262ceda73fb021fca701"
+    },
+    {
+      "path": "interpretability_interplm_projection/selection_locks/real/validation_feature_maxima.npy",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\selection_locks\\real\\validation_feature_maxima.npy",
+      "bytes": 41088,
+      "sha256": "00fdccd7b7404b3c891f427db17dfeec3bfac75771796dc7ee2856a294d92d01"
+    },
+    {
+      "path": "interpretability_interplm_projection/showcase_00_verify.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\showcase_00_verify.py",
+      "bytes": 11403,
+      "sha256": "5afdef22d65eddda034f799df93c1095308bc582e7d2a6e20360afcbe1830392"
+    },
+    {
+      "path": "interpretability_interplm_projection/showcase_01_extract.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\showcase_01_extract.py",
+      "bytes": 7362,
+      "sha256": "b294caccca73816e0ba7e296ea1454da43dd1102dd9991670413ab8adcb28828"
+    },
+    {
+      "path": "interpretability_interplm_projection/showcase_02_patterns.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\showcase_02_patterns.py",
+      "bytes": 9959,
+      "sha256": "3130f40e70c95cd11d2420151091a7b7ef912934548ce011b0f8b76838fea5c0"
+    },
+    {
+      "path": "interpretability_interplm_projection/showcase_03_structures.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\showcase_03_structures.py",
+      "bytes": 3516,
+      "sha256": "178c009a730505ec102d099897e164085d9d1dc580201da3fd73f802a7733890"
+    },
+    {
+      "path": "interpretability_interplm_projection/showcase_04_structural.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\showcase_04_structural.py",
+      "bytes": 9525,
+      "sha256": "5577c98e2a970233ba47481464eef832c32506e1adae895f33c40e66fa1a6a67"
+    },
+    {
+      "path": "interpretability_interplm_projection/showcase_05_chemistry.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\showcase_05_chemistry.py",
+      "bytes": 11693,
+      "sha256": "88faac52ef9b6aad684e7fb833602d137fac111348ee39089a79e8cb7ad23002"
+    },
+    {
+      "path": "interpretability_interplm_projection/showcase_06_bonds.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\showcase_06_bonds.py",
+      "bytes": 10793,
+      "sha256": "14795eb18ed6ab93850d40fa85719dba1fb113bf5efbafec776d5fc953424794"
+    },
+    {
+      "path": "interpretability_interplm_projection/showcase_22_struct_export.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\showcase_22_struct_export.py",
+      "bytes": 7919,
+      "sha256": "fa4d130d3271e3d1367eff9aa64e85f7eedf2d59f15acac312c41a6502b8426a"
+    },
+    {
+      "path": "interpretability_interplm_projection/showcase_24_struct_figures.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\showcase_24_struct_figures.py",
+      "bytes": 19940,
+      "sha256": "cdfddc80777d2908271cd7960cab77e47bb733d507e54b4708dfd12ffcba4884"
+    },
+    {
+      "path": "interpretability_interplm_projection/showcase_28_final_panels.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\showcase_28_final_panels.py",
+      "bytes": 21018,
+      "sha256": "d93f169698b1f9245f3e98d326873300eec7733b0ee1a0b268d45e0de71d2b7b"
+    },
+    {
+      "path": "interpretability_interplm_projection/showcase_29_blue_render.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\showcase_29_blue_render.py",
+      "bytes": 11497,
+      "sha256": "2880f596a387a5f5b01dd2e086031001f6ccd91ee1d04305c2e6741fb13e6494"
+    },
+    {
+      "path": "interpretability_interplm_projection/summarize_screen.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\summarize_screen.py",
+      "bytes": 1501,
+      "sha256": "c8d5fa67fd4779c18a530756db1cf23aaa26f89775b7dd433d412e41e0cd6e7d"
+    },
+    {
+      "path": "interpretability_interplm_projection/train_final_coverage.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\train_final_coverage.py",
+      "bytes": 11646,
+      "sha256": "917dde4a06bdcee09f64120d1ca57ac4be8e9c5481328e906605ca2fb2bc900d"
+    },
+    {
+      "path": "interpretability_interplm_projection/train_screen.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\train_screen.py",
+      "bytes": 16627,
+      "sha256": "83e13c4ec637f65da0c03b80b50e96465735e611eb16fc928483d4096c9f1aa5"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/PROTOCOL_v1.2_REPLAY_FROZEN.md",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\PROTOCOL_v1.2_REPLAY_FROZEN.md",
+      "bytes": 4550,
+      "sha256": "e360bc39de5acc9b8945b1008552d184a3d6b17b7766b3f632bdee1d00b83663"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/RANDOM_SELF_LOCKED_TEST_AUTHORIZATION_2026-09-15.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\RANDOM_SELF_LOCKED_TEST_AUTHORIZATION_2026-09-15.json",
+      "bytes": 875,
+      "sha256": "ac44d062056e46de7854cff34c324596a82eb8e0fee2f0431320e25cd90b8034"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/RANDOM_SELF_NONPAD_SAE_PROTOCOL_LOCK.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\RANDOM_SELF_NONPAD_SAE_PROTOCOL_LOCK.json",
+      "bytes": 1961,
+      "sha256": "01ed28623535addcec6b971c312c13f95e9d8b6858c4a6eaa277ce823e0a4038"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/REAL_ONLY_LOCKED_TEST_AUTHORIZATION_2026-09-15.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\REAL_ONLY_LOCKED_TEST_AUTHORIZATION_2026-09-15.json",
+      "bytes": 2204,
+      "sha256": "c4c819c626d88bcaaf2c949cd23bcd68468aaf33d06f09d244de04d001a3e5a2"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/TEST_TOKEN_ONLY_ACCESS_ADDENDUM_2026-09-14.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\TEST_TOKEN_ONLY_ACCESS_ADDENDUM_2026-09-14.json",
+      "bytes": 1914,
+      "sha256": "badaa1826d522992dfe390cfcf564f9aedb0d1a1b72edca24b832f58908373b7"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/VALIDATION_EVALUATION_LOCK_v2.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\VALIDATION_EVALUATION_LOCK_v2.json",
+      "bytes": 4120,
+      "sha256": "2fc32f5e7b912a34d2b5c21b6b81f3cf0034ea266168d336604725d4e1e6034c"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/audit_random_self_locked_evaluation.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\audit_random_self_locked_evaluation.py",
+      "bytes": 19025,
+      "sha256": "ec88cac085f47666fe2efeed07aaaf54bafc9eea7d3b2c48e8198b6a1309df85"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/audit_real_locked_test.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\audit_real_locked_test.py",
+      "bytes": 5731,
+      "sha256": "1acc146f0f046335d3c2aaba3ef31e3eef14152495fe7bfa1bed7b061f7e98ba"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/build_eval_sequence_bundle.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\build_eval_sequence_bundle.py",
+      "bytes": 6951,
+      "sha256": "2a76554c4ef35ab1fe2d8f3b3f82c1fa3e7e80edac025c14441ace4483136535"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/build_local_test_sequence_bundle.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\build_local_test_sequence_bundle.py",
+      "bytes": 5348,
+      "sha256": "4feb91733746e93d875058233c243c0830a9d739bb1827803d4b9a12295ba831"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/build_locked_test_target_cache.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\build_locked_test_target_cache.py",
+      "bytes": 9168,
+      "sha256": "cf69a0b84526c686bd2a60a370e494a94dfd2b2c78724ae5c4955cc22bed2145"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/build_validation_protein_concept_cache.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\build_validation_protein_concept_cache.py",
+      "bytes": 11874,
+      "sha256": "e27ab379550ae08563e1f4b14de3d69aa1404c62365e208aec08303d5e64135e"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/collect_validation_feature_maxima.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\collect_validation_feature_maxima.py",
+      "bytes": 18686,
+      "sha256": "15117053465e9ea478ba4d88d0662e60ec8e499fb4bbea7cbbae6636b8274543"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/decoder_case_figures.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\decoder_case_figures.py",
+      "bytes": 15792,
+      "sha256": "8829223d9fb0167e77fd3a1bfaec8eb2a9964a30627445f8f5342ce609c44462"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/decoder_case_sweep.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\decoder_case_sweep.py",
+      "bytes": 25093,
+      "sha256": "0e1817a5174a260a0b4459ce2013348d9ced94fc18fcb5552269ae22af01c01d"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/decoder_panels_v2_plot.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\decoder_panels_v2_plot.py",
+      "bytes": 28264,
+      "sha256": "384fcd97b7efdb2cda29b427d7c4cef34ff3348de7318ede250ab8d965f8ca27"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/generate_local_real_test_tokens.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\generate_local_real_test_tokens.py",
+      "bytes": 13183,
+      "sha256": "c5df03a6ed87ddd4e047f7c8c764487eb1058c61c4162d79fda3853f3a55a711"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/protocol_lock_v1.2.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\protocol_lock_v1.2.json",
+      "bytes": 773,
+      "sha256": "f1e6b19d674644d9acb4637b6172c9c98f8a5ea8455ab3e20ff2af03687c23e7"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/random_self_eval_server_v1/audit_random_eval_corpus.py",
+      "source": "C:\\Users\\QIN Zheng\\Documents\\ChatGPT\\dualmodel\\random_self_eval_server_v1\\audit_random_eval_corpus.py",
+      "bytes": 7001,
+      "sha256": "ba9437844a2537e9e3b624d4962c2cbc639bc9c1c922b3ff83db74ee2bc333ca"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/random_self_eval_server_v1/random_eval_token_worker.py",
+      "source": "C:\\Users\\QIN Zheng\\Documents\\ChatGPT\\dualmodel\\random_self_eval_server_v1\\random_eval_token_worker.py",
+      "bytes": 11184,
+      "sha256": "d3c57b82399092f2f5ef7067c7e1c95f2d02d5c8862b3359acf83e9bb8e2a2d1"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/random_self_generation_full/RANDOM_FULL_PROTOCOL.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\random_self_generation_full\\RANDOM_FULL_PROTOCOL.json",
+      "bytes": 3300,
+      "sha256": "784136936d2c8f296dfdf7d5a63d17b45080d6920f4837cb063f607a3ca19fc4"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/random_self_generation_full/audit_random_corpus.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\random_self_generation_full\\audit_random_corpus.py",
+      "bytes": 7075,
+      "sha256": "afd6501ffdb89ab6e1500b4d48035a753faca1c9e55f53f6fe25bc503c69bb1b"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/random_self_generation_full/fingerprint.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\random_self_generation_full\\fingerprint.py",
+      "bytes": 1655,
+      "sha256": "da170b27b7de2ddf7bd074aa00c113059bc04acd9fb930d2a7afe2f5be27c404"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/random_self_generation_full/random_token_worker.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\random_self_generation_full\\random_token_worker.py",
+      "bytes": 10028,
+      "sha256": "0ac15792a6268e13e653f9b0e5f27b4d7a8d6c3858c57c26aee3611a68409f96"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/run_random_self_locked_evaluation.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\run_random_self_locked_evaluation.py",
+      "bytes": 42524,
+      "sha256": "e225d14c50deeaf42e8da384a7f3ff6b9d60fcc0ced2af689e0728409601c423"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/run_real_full_validation.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\run_real_full_validation.py",
+      "bytes": 23017,
+      "sha256": "1b9be08f6ef08def8033cba826f902e00eb7225cc972dc128d533711fec90e77"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/run_real_locked_test.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\run_real_locked_test.py",
+      "bytes": 21227,
+      "sha256": "9fef6caecc06e5030399d4091e61c0917899492bf4ce014c9e7a1c6ecc70a1f6"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/runs/layer24_full_real_v1/FULL_REAL_LOCK.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\runs\\layer24_full_real_v1\\FULL_REAL_LOCK.json",
+      "bytes": 2066,
+      "sha256": "8440455e01c21d98f20f81d108bc942c7aa3a25f53f0b155ab3df0dc74cb517d"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/server_bundle_v1/scripts/audit_token_corpus.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\server_bundle_v1\\scripts\\audit_token_corpus.py",
+      "bytes": 3296,
+      "sha256": "fbdf518df021661c55624f51b9d7097ee93418d1dfef23bd5e7993630ea80f3e"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/server_bundle_v1/scripts/build_eligible_sequences.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\server_bundle_v1\\scripts\\build_eligible_sequences.py",
+      "bytes": 6018,
+      "sha256": "8d807d3f202cf1487068ddae2658e20ee86ac9903286d67768489d1c3010fc70"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/server_bundle_v1/scripts/local_replay_train_sae.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\server_bundle_v1\\scripts\\local_replay_train_sae.py",
+      "bytes": 19088,
+      "sha256": "b9b7c46416b8b201e91550abb09ec9296c5d1fbd37b280bc180b4bb7b2c01fc3"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/server_bundle_v1/scripts/server_generate_eval_tokens.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\server_bundle_v1\\scripts\\server_generate_eval_tokens.py",
+      "bytes": 8473,
+      "sha256": "caeb2dce4a80b49466947e5302c1a38cbcccf5865f9933fa2a77d6fd492e8e06"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/server_bundle_v1/scripts/server_generate_layer24.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\server_bundle_v1\\scripts\\server_generate_layer24.py",
+      "bytes": 17772,
+      "sha256": "3f74d31ea35ff871410391435edf73f41eebff0d7710bd2d1308617b84c36827"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/server_bundle_v1/scripts/verify_sequence_bundle.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\server_bundle_v1\\scripts\\verify_sequence_bundle.py",
+      "bytes": 2060,
+      "sha256": "b0fba94db370f6e989eaff4973f4a36a673db96f0dab992712b270f2582609d5"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/LEVEL2_CASE_SELECTION_PROTOCOL_v1.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\LEVEL2_CASE_SELECTION_PROTOCOL_v1.json",
+      "bytes": 2250,
+      "sha256": "58a97b906192a9429a206a09cd3c6b2f21f3a022a60a51a2bb17b5475ba7ec90"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/LEVEL2_DISPLAY_CASE_PROTOCOL_v1.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\LEVEL2_DISPLAY_CASE_PROTOCOL_v1.json",
+      "bytes": 1322,
+      "sha256": "2c09a868ea2226a047806f8f4eb2b21f72aaab869f4b59fddb73ba7c5b143821"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/LEVEL4_SHOWCASE_SELECTION_PROTOCOL_v1.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\LEVEL4_SHOWCASE_SELECTION_PROTOCOL_v1.json",
+      "bytes": 1448,
+      "sha256": "b7d0d011cd5dc61effd9b37f83c37e9633681918da13bf2c2ff39bec2ca4be86"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/TEST_PARTITION_FIX_ADDENDUM_v1_1.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\TEST_PARTITION_FIX_ADDENDUM_v1_1.json",
+      "bytes": 1373,
+      "sha256": "9c6c35febf14aa1b41916b6468e63624afb4b1a5223291415b6365e6968bee35"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/TEXT_ALIGNMENT_PROTOCOL_v1.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\TEXT_ALIGNMENT_PROTOCOL_v1.json",
+      "bytes": 4977,
+      "sha256": "6f0143bde35ed2267092a143fcf47bc77bc1274334226e795b4fd70b0da58bb7"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/TEXT_RULE_LOCK_v1.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\TEXT_RULE_LOCK_v1.json",
+      "bytes": 1236,
+      "sha256": "c793892c3c306bcc612f7a45ce9b8b77983edf84168b0a5d804d0014e3f0090c"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/TEXT_RULE_LOCK_v1_1.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\TEXT_RULE_LOCK_v1_1.json",
+      "bytes": 1674,
+      "sha256": "c798c1d3c8f58b74a636b123fc2074cd3f1f4424bd39acc901127562855f7156"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/analyze_level4_feature_text_alignment.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\analyze_level4_feature_text_alignment.py",
+      "bytes": 25651,
+      "sha256": "b90bc4c898ab42766100b66a62f5033380ff7073a60c3ffc2bbb4b939628380e"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/build_and_audit_text_rules.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\build_and_audit_text_rules.py",
+      "bytes": 23996,
+      "sha256": "9ffca5f796fac1d3ded24d3fefb4fffd59c0dfe4d12dc475c17ae84355c995c9"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/build_level2_token_localization.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\build_level2_token_localization.py",
+      "bytes": 12746,
+      "sha256": "43260b08efa366c4ec093451f47230a56dfbc3c2a6398cffa3171d39c016f3a7"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/build_level3_high_value_bridge.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\build_level3_high_value_bridge.py",
+      "bytes": 5478,
+      "sha256": "5ebba56b754a307c4de5593f90c4b3dcda8d94bbee0089f12a0d340d1c15c4ad"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/decode_text_corpus.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\decode_text_corpus.py",
+      "bytes": 8170,
+      "sha256": "d2bb08b129f3c3ed171da1bcefd6f2590ed6ebb5ff6a2fb12b6d67488bdf6758"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/evaluate_text_rules.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\evaluate_text_rules.py",
+      "bytes": 13358,
+      "sha256": "9378e3831e81da0dffb9e0466ee9a9a7e50ff9b3ecdb96625d698d1a9e3468ab"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/extract_selected_feature_token_curves.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\extract_selected_feature_token_curves.py",
+      "bytes": 21602,
+      "sha256": "84bf5520080e7ee7fdc118689e96ca7592bfcf55522798911bfb7071647a8d9f"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/freeze_text_rules.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\freeze_text_rules.py",
+      "bytes": 6650,
+      "sha256": "af82d8cdbd90847110bc2b0ef97fb5abd372e09bc5851069a4720f00f4a3144e"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/frozen_rules_v1/concept_text_rules_v1_frozen.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\frozen_rules_v1\\concept_text_rules_v1_frozen.json",
+      "bytes": 548583,
+      "sha256": "2a52abca4d11fdbd87d0e2c3dceb1f2e3dc1463655fe1c4a4f1de5dc3d7ee1f1"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/frozen_rules_v1/rule_freeze_manifest.json",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\frozen_rules_v1\\rule_freeze_manifest.json",
+      "bytes": 671,
+      "sha256": "290d0d0a61706e6c574c7f117216eb9365db8e20e6a489da77e585502d77ca37"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/level1_to4_detailed_report_v1/protein_collapsed_phrase_sensitivity.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\level1_to4_detailed_report_v1\\protein_collapsed_phrase_sensitivity.py",
+      "bytes": 3452,
+      "sha256": "c91e3da69d62b55e8522989a95a4f99beeffd685a8f7bf4987a39749bb0aba9d"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/report_v1/audit_panel_alignment.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\report_v1\\audit_panel_alignment.py",
+      "bytes": 39364,
+      "sha256": "43958e6b49d897f326ff64e73cbed0bf057e17c06533b5b57d3dededf8111e76"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/report_v1/make_level3_overview_figure.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\report_v1\\make_level3_overview_figure.py",
+      "bytes": 7250,
+      "sha256": "df4391d6a2c2c54c15ef99a922e1b78872381076191c16db89741ffad1d7ebe4"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/select_high_value_features.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\select_high_value_features.py",
+      "bytes": 13392,
+      "sha256": "e896464cb058d02e8458d0e83eb4d8b0fd6cf18fa980ec064294fc8110cd7bc0"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/select_level2_display_cases.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\select_level2_display_cases.py",
+      "bytes": 6656,
+      "sha256": "8d709b42ae0c703dec11e7f0f2757da3caf61ff44cbad8e9d365f6301065fceb"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/select_level4_showcases.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\select_level4_showcases.py",
+      "bytes": 5807,
+      "sha256": "91968fd5ac949dfe38fb1212a74055bc9948065bf95c400329c4291714b06185"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/text_alignment_v1/verify_selected_feature_token_curves.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\verify_selected_feature_token_curves.py",
+      "bytes": 8647,
+      "sha256": "be60c3087f6d03978db114430f8c3c7c1b48b4dba43e20d6ad072a24e0b88ba3"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/train_layer24_dual_arm.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\train_layer24_dual_arm.py",
+      "bytes": 21412,
+      "sha256": "9c7b47b5c3dbbe2a979256d34112bb6a0c55586df9aa22b8c5e8ed7afdc3e325"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/train_random_self_nonpad_sae.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\train_random_self_nonpad_sae.py",
+      "bytes": 31167,
+      "sha256": "e27abd7bfb7da757734877cef7547fad40ad40171c13c76a6184ccb59c2af3eb"
+    },
+    {
+      "path": "interpretability_interplm_text_decoder/verify_decoder_cases.py",
+      "source": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\verify_decoder_cases.py",
+      "bytes": 8192,
+      "sha256": "3fbd37021e5f19e8a2ca70775452dbd910f19cadb7f9f585d755bf2ab113834a"
+    }
+  ]
+}

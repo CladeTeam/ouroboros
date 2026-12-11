@@ -1,0 +1,13 @@
+# Historical SAE replay environment, checked with Python 3.12 in WSL.
+torch==2.7.1
+transformers==4.45.2
+sentencepiece
+numpy
+pandas
+scipy
+biopython
+matplotlib
+pillow
+statsmodels
+tqdm
+pyarrow

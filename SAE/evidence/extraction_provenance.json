@@ -1,0 +1,272 @@
+{
+  "sources": [
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\locked_test\\real\\locked_test_concepts.tsv",
+      "bytes": 83867,
+      "sha256": "2d8842402104a7dae98dc1e1a3f027be3c9d32b1bea6565427c278ab3657ea3b"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_projection\\results\\locked_test\\random_seed1701\\locked_test_concepts.tsv",
+      "bytes": 80805,
+      "sha256": "11ef1a873ed6e1c0cf459389dd1abf79bf039eb5f52c43f698fadcf6ee2fed89"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\runs\\layer24_full_real_v1\\test_locked_real_v1\\locked_test_results_335.tsv",
+      "bytes": 64430,
+      "sha256": "105435fa41e01af148a7de19f951e2297a31eb209e13faa4031fb0c964567caf"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\runs\\random_self_nonpad_layer24_full_v1\\test_locked_random_self_v1\\locked_test_results_335.tsv",
+      "bytes": 45322,
+      "sha256": "be6688b55f70db2b6f0525c7813f7afd4c5ccefcf2708952d87b0f1e2e02be84"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\cache\\test_protein_concepts_locked449_v1\\proteins.tsv",
+      "bytes": 386306,
+      "sha256": "ef8d17eb8c9c4b3a7cae91415664f864db8796dd7c1d88fa909bb59f4d8800dd"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\cache\\test_protein_concepts_locked449_v1\\concept_names.txt",
+      "bytes": 11281,
+      "sha256": "325c5ca7e686efe99b4a186752e4df1d3aeaf2c8f6df77c9a43d35c82840d75c"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\cache\\test_protein_concepts_locked449_v1\\protein_concepts.npz",
+      "bytes": 408548,
+      "sha256": "775faedd8e837edf29109c7e3557dd31b14b2b33f819376bbe68e273a791d449"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\level4_test_locked_v1\\protein_feature_maxima.npz",
+      "bytes": 1614778,
+      "sha256": "3c46ae22142f79c25c864e9a5881bd6d959704da62c9449d81093e05d17de977"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\test_text_evaluation_v1\\positive_text_matches.jsonl.gz",
+      "bytes": 176331,
+      "sha256": "db3d64c15fa7713d9a59d999746a2195a02e9ce955b10a882f80e96a8c08c5da"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\manifest.json",
+      "bytes": 12485,
+      "sha256": "0d381f4daed4e2a2b5145182abae5cf93214139ce188196fe6ee0cce04ea81f0"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0000.npz",
+      "bytes": 244648,
+      "sha256": "068be03758bcf0eb54b8ac06df74947b9c2199b7b97c7941bee92b4ec7485b4b"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0001.npz",
+      "bytes": 249055,
+      "sha256": "aa63447aab3225c9e31a816c5d62eddaaa41b29a593639c8311043d61c240678"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0002.npz",
+      "bytes": 259510,
+      "sha256": "2359e35fbda0c1bf2e5728d0e28bb675d56565dbea9740f05cdc36caa6ba503b"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0004.npz",
+      "bytes": 258397,
+      "sha256": "9604cf4013a7237abc0b3757de3b60cf0d0ee77ead371027456998d2ab507e04"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0005.npz",
+      "bytes": 67902,
+      "sha256": "f44f2ea33aa363e5e19fb1eea0a95cb1913454608f5b919b50388e0496e1cf9b"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0006.npz",
+      "bytes": 255919,
+      "sha256": "c0dbb9e1fc28c5e22a293ffa29acc311fc53a936a9dbadae4d485f804d82bef4"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0007.npz",
+      "bytes": 264551,
+      "sha256": "72d03409c5500868a8e6c6a2b559deaa93a775340e88b9283836387336748759"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0008.npz",
+      "bytes": 255320,
+      "sha256": "4b9e18be8435d7a80f2c3fa4f8087d318b664444db5f4371e63b7838ccfa18ee"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0009.npz",
+      "bytes": 246147,
+      "sha256": "fea7dea9c86da80b68c11cc229387cb8e6d90c5054af08f85cdf1362f8fe84a1"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0012.npz",
+      "bytes": 248049,
+      "sha256": "8e793206c064f3a0fc0e65719dcc594dd7cf0afab96f1d72f97e93188c8e551d"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0013.npz",
+      "bytes": 242727,
+      "sha256": "0709bfddb95cef08f5a06587583cde196f0417d4acb6eea1e56c856132c77d38"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0014.npz",
+      "bytes": 259154,
+      "sha256": "f844baf26cc72da73ef9e558dddb241b7b97c6117daaa3d4a74e8f94cedc8c61"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0015.npz",
+      "bytes": 237195,
+      "sha256": "2e0bcdf6db760eab32353dc201bdba16c652db5c4cee6bb80e540d255ad8389d"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0016.npz",
+      "bytes": 266673,
+      "sha256": "9b6819817a9070d7b9f5405f461dd56d8c3e9e540ce1afa6e687e61dd8e8322a"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0018.npz",
+      "bytes": 235478,
+      "sha256": "1ca89cf32de83fb5ba7f2017fc019c0f0361f4034429c7c64eadb964f36eeeef"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0019.npz",
+      "bytes": 257972,
+      "sha256": "dcc00e640f09a1847be7152fdc452920829079e84ed1ae90e42e59367c17a037"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0020.npz",
+      "bytes": 251854,
+      "sha256": "d0e84e2fda5bb5f1db3299086d6d1c959a303ec4ba42adcb3fd253f880f3d067"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0023.npz",
+      "bytes": 128840,
+      "sha256": "44d37e2cf57ab80891ab8138085086451b958b337e49df9c8d2fdb72f95fe6e5"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0024.npz",
+      "bytes": 254924,
+      "sha256": "8d94eafb698f903f1ff4785d71e78e30e80029fc5a435900fe53cec1ed252647"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0025.npz",
+      "bytes": 256848,
+      "sha256": "2f90883362a329701b77b01ac3b1be4528a029a203607b5f51a89c763da27485"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0026.npz",
+      "bytes": 237304,
+      "sha256": "5d64006cdd3831334ee199247748206c326386e929deec79a8f5095c85431476"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0027.npz",
+      "bytes": 253013,
+      "sha256": "35bf565d2024dfdc348d735210baf5df1ddf5504ea227c1dd792d1e5d5bee673"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0028.npz",
+      "bytes": 249592,
+      "sha256": "ce5a2c7346ee0e0b7d1633b85de583138b044d4ff6e1a7b9e328ba2abb40da05"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0029.npz",
+      "bytes": 177381,
+      "sha256": "80d35de70ff05a7345a7b3098ae64cc0a33c8e8c615ac4629dd5938a517339c7"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0030.npz",
+      "bytes": 254494,
+      "sha256": "98b65d85a942707ac05e627a0fdcb3d8d6aa65b680f1981e8aa21257a27dd28a"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0031.npz",
+      "bytes": 256041,
+      "sha256": "3ef3fbba37ac12e6bc53b8f7d91949a99f329f4725534a0c79b22eb1b2eff612"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0033.npz",
+      "bytes": 251648,
+      "sha256": "cf702ddd1c367306f583a3ae9366cf1d58a2df79014ec79488dcf5570fa10af2"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0034.npz",
+      "bytes": 250986,
+      "sha256": "a58f90ad1935db259869dd6f8d6f23d6cd5dad2b33c57d782ef1f1fb1b26c3f3"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0035.npz",
+      "bytes": 131687,
+      "sha256": "5419a846adb8b6a9ba21057fd2b7c6c8a6e518153d11620227a9bdda3a5c3669"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0036.npz",
+      "bytes": 268805,
+      "sha256": "b27bccb4e7fdd430ce0924d1c05ad3d95b47468301bb6a8042a83fefba763fda"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0038.npz",
+      "bytes": 261378,
+      "sha256": "cd8ec825c5c093e41b78ac1e073106f1d1de96332afe52445f57c7dd877de3fe"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0039.npz",
+      "bytes": 232642,
+      "sha256": "b3d15c97506c64b88b32176db75490b06d79e36b7ab0530bb9ce0501721e8f70"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0040.npz",
+      "bytes": 246946,
+      "sha256": "afdd5bd5bb27dd09dfb2fb44dab4f7c62b75f372cdb923a6541eb18bf87978dc"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0045.npz",
+      "bytes": 236845,
+      "sha256": "2dbabf88d6b7549e160472b4008526728a5605c039680f3b2deba3780a6f7039"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0046.npz",
+      "bytes": 237738,
+      "sha256": "64f450517a09150a3128459c82a6c40c88c18a887f6ded36fee7ba6fbb1bc488"
+    },
+    {
+      "path": "D:\\dual_t5_workspace\\interpretability_interplm_text_decoder\\text_alignment_v1\\token_curves_test_v1\\chunks\\input_0047.npz",
+      "bytes": 124006,
+      "sha256": "15f14754d279a7efce464b63e1271cfbcb3477ec7a016a3edabd2b5cb0761f58"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "decoder_random_counts.tsv",
+      "bytes": 45322,
+      "sha256": "be6688b55f70db2b6f0525c7813f7afd4c5ccefcf2708952d87b0f1e2e02be84"
+    },
+    {
+      "path": "decoder_real_counts.tsv",
+      "bytes": 64430,
+      "sha256": "105435fa41e01af148a7de19f951e2297a31eb209e13faa4031fb0c964567caf"
+    },
+    {
+      "path": "kinase_positive_mentions.json",
+      "bytes": 35499,
+      "sha256": "50b0b383ff43b9bef8d331c44d8a289b41b8958d52696ac5b36533aa11f4b254"
+    },
+    {
+      "path": "kinase_positive_token_curves.npz",
+      "bytes": 5421,
+      "sha256": "e132811fa82ed41c69ebc7e5d74c14d2d69cec654823acf5f558876f5e4dc72b"
+    },
+    {
+      "path": "kinase_test_maxima.npz",
+      "bytes": 178209,
+      "sha256": "748a0caf71f14887e383e02cbe2bfb4066140137da30dee8ca7ca56410e37037"
+    },
+    {
+      "path": "projection_random_counts.tsv",
+      "bytes": 80805,
+      "sha256": "11ef1a873ed6e1c0cf459389dd1abf79bf039eb5f52c43f698fadcf6ee2fed89"
+    },
+    {
+      "path": "projection_real_counts.tsv",
+      "bytes": 83867,
+      "sha256": "2d8842402104a7dae98dc1e1a3f027be3c9d32b1bea6565427c278ab3657ea3b"
+    }
+  ],
+  "extraction": "Exact saved-count copies and selected-column/row extraction. No activation rounding, rescaling, model inference, or label editing."
+}

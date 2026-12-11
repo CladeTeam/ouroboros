@@ -1,0 +1,137 @@
+{
+  "scope": "saved-count F1 reconstruction and archived PDB coordinate analysis",
+  "projection_scores": {
+    "real": {
+      "result_sha256": "2d8842402104a7dae98dc1e1a3f027be3c9d32b1bea6565427c278ab3657ea3b",
+      "concepts": 449,
+      "eligible_concepts": 335,
+      "non_residue_concepts": 224,
+      "mean_f1": 0.13032622916282988,
+      "mean_non_residue_f1": 0.12052787308897835,
+      "maximum_count_reconstruction_error": 0.0
+    },
+    "random_seed1701": {
+      "result_sha256": "11ef1a873ed6e1c0cf459389dd1abf79bf039eb5f52c43f698fadcf6ee2fed89",
+      "concepts": 449,
+      "eligible_concepts": 335,
+      "non_residue_concepts": 224,
+      "mean_f1": 0.08955104252110771,
+      "mean_non_residue_f1": 0.043806491729476,
+      "maximum_count_reconstruction_error": 0.0
+    }
+  },
+  "paper_cases": {
+    "Q9SUV6": {
+      "annotated_cysteines": [
+        46,
+        57,
+        69,
+        70,
+        83,
+        85,
+        106,
+        114
+      ],
+      "short_predicted_contacts": [
+        {
+          "residues": [
+            46,
+            83
+          ],
+          "sulfur_distance_angstrom": 2.0106839632324123,
+          "matches_annotated_pair": false
+        },
+        {
+          "residues": [
+            57,
+            69
+          ],
+          "sulfur_distance_angstrom": 2.0187533281706314,
+          "matches_annotated_pair": true
+        },
+        {
+          "residues": [
+            70,
+            106
+          ],
+          "sulfur_distance_angstrom": 2.043336976614479,
+          "matches_annotated_pair": true
+        },
+        {
+          "residues": [
+            85,
+            114
+          ],
+          "sulfur_distance_angstrom": 2.028227551336388,
+          "matches_annotated_pair": false
+        }
+      ],
+      "annotated_pair_distances": [
+        {
+          "residues": [
+            46,
+            85
+          ],
+          "sulfur_distance_angstrom": 9.746114405238634
+        },
+        {
+          "residues": [
+            57,
+            69
+          ],
+          "sulfur_distance_angstrom": 2.0187533281706314
+        },
+        {
+          "residues": [
+            70,
+            106
+          ],
+          "sulfur_distance_angstrom": 2.043336976614479
+        },
+        {
+          "residues": [
+            83,
+            114
+          ],
+          "sulfur_distance_angstrom": 10.783908428765518
+        }
+      ],
+      "short_contacts_matching_annotated_pairs": 2
+    },
+    "Q0JB88": {
+      "putative_sites": [
+        {
+          "label": "A",
+          "ligand_residues": [
+            146,
+            149,
+            205,
+            208
+          ],
+          "sulfur_centroid_distances_angstrom": [
+            2.2035181670456003,
+            2.2424774943129275,
+            2.3896080876369683,
+            2.278272440359142
+          ]
+        },
+        {
+          "label": "B",
+          "ligand_residues": [
+            162,
+            165,
+            189,
+            192
+          ],
+          "sulfur_centroid_distances_angstrom": [
+            2.1743181977346357,
+            2.2283703967249275,
+            2.3773140568717452,
+            2.2585068352785616
+          ]
+        }
+      ],
+      "centre_definition": "arithmetic centroid of four sulfur atoms"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "purpose": "immutable validation-only feature-concept-threshold and normalization lock for one-shot test evaluation",
+  "lock_id": "b2aa2fcc132029d3b7308321ff09ebb1245a5c190070695efc1d451957611579",
+  "run_name": "random_model_baseline_coverage_w10240_lr2e-4_l10.04",
+  "sae_config": {
+    "name": "projection_w10240_lr2e-4_l10.04_seed17",
+    "dictionary_size": 10240,
+    "learning_rate": 0.0002,
+    "l1_penalty": 0.04,
+    "seed": 17
+  },
+  "training_step": 500000,
+  "validation_source_shards": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "validation_proteins": 21045,
+  "validation_residues": 5401886,
+  "concepts": 449,
+  "eligible_concepts": 335,
+  "eligible_non_aa_concepts": 224,
+  "thresholds": [
+    0.0,
+    0.15000000596046448,
+    0.5,
+    0.6000000238418579,
+    0.800000011920929
+  ],
+  "selection_rule": "for each concept, maximize validation F1 over all SAE features and the fixed threshold grid",
+  "normalization_rule": "divide each SAE feature by its own maximum activation on the matching full validation cache; clamp denominator to 1e-12",
+  "maxima_shape": [
+    10240
+  ],
+  "zero_validation_max_features": 6167,
+  "representation_randomization": {
+    "randomized": true,
+    "method": "independent within-tensor permutation of protein encoder and fc_p2t parameters",
+    "seed": 1701,
+    "tensors": 196,
+    "elements": 303220224
+  },
+  "files": {
+    "selection": "locked_feature_concept_threshold.tsv",
+    "validation_feature_maxima": "validation_feature_maxima.npy"
+  },
+  "artifact_sha256": {
+    "candidate_pt": "4a70191c20d539370cee04b93a6d7ba6b5363ab658292b5794628633f5c524de",
+    "training_manifest": "715cb3370306740f31f313787886efc46ae2305d743c853c2774301fdade3a0b",
+    "validation_cache_manifest": "0ea4719dbd55e75157f6844fd410ab352d77ed010ff3ddc260bb3db176a32aeb",
+    "validation_evaluation_manifest": "0be0caf02ebaa021b4025f417dec8880ef53d23fe759191bb086fbf3612a0da2",
+    "locked_selection_tsv": "2312695082a9369490e7435c29567fac32f96a26aa26e8de504f87578075a8f8",
+    "validation_feature_maxima_npy": "87b0f4e39c14f897fe4e30475903390ee9bcd1b30abdcde4ffd0bedb1553588f"
+  },
+  "test_accessed": false
+}

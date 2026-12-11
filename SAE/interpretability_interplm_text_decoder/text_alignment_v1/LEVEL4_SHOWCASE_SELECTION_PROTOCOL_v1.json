@@ -1,0 +1,37 @@
+{
+  "status": "frozen_before_validation_level4_results",
+  "frozen_at_local_date": "2026-09-15",
+  "purpose": "Choose report examples from validation-eval80 only before applying or inspecting Level-4 test alignment results.",
+  "mandatory_showcase": {
+    "concept": "Domain_Carrier",
+    "feature": 2750,
+    "reason": "Prespecified user-requested example, independent of Level-4 outcome."
+  },
+  "additional_positive_showcases": {
+    "count": 3,
+    "eligibility": [
+      "truth_positive_phrase_occurrences >= 3",
+      "phrase_minus_background_median > 0",
+      "mention_vs_omission_rank_biserial > 0"
+    ],
+    "ranking": [
+      "ascending phrase_vs_background_q_bh, with unavailable values last",
+      "ascending mention_vs_omission_q_bh, with unavailable values last",
+      "descending truth_positive_phrase_occurrences",
+      "ascending feature ID",
+      "ascending concept"
+    ],
+    "deduplication": "one showcase per feature"
+  },
+  "boundary_showcase": {
+    "count": 1,
+    "eligibility": "correct_text_mention_proteins == 0",
+    "ranking": [
+      "descending validation_locked_activation_f1",
+      "ascending feature ID",
+      "ascending concept"
+    ],
+    "interpretation": "Strong protein-level activation--concept association without an explicit generated-text mention."
+  },
+  "test_policy": "Apply these selected feature--concept identities to test without replacement, reranking or favorable-case substitution."
+}

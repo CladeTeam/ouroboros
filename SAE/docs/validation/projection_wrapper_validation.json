@@ -1,0 +1,86 @@
+{
+  "help": {
+    "build_validation_cache.py": {
+      "exit_code": 0,
+      "usage": "usage: build_validation_cache.py [-h] [--scope {validation20,validation_full}]"
+    },
+    "evaluate_validation20.py": {
+      "exit_code": 0,
+      "usage": "usage: evaluate_validation20.py [-h]"
+    },
+    "freeze_validation_selection.py": {
+      "exit_code": 0,
+      "usage": "usage: freeze_validation_selection.py [-h] --run-dir RUN_DIR"
+    },
+    "build_test_cache.py": {
+      "exit_code": 0,
+      "usage": "usage: build_test_cache.py [-h] --output-dir OUTPUT_DIR --selection-lock"
+    },
+    "evaluate_locked_test.py": {
+      "exit_code": 0,
+      "usage": "usage: evaluate_locked_test.py [-h] --run-dir RUN_DIR --test-cache TEST_CACHE"
+    }
+  },
+  "inspect": {
+    "train_final_coverage.py": {
+      "all_data_paths_rebased": true,
+      "paths": {
+        "train_final_coverage.CHECKPOINT": "/tmp/sae-wrapper-check-ddfu_26b/model_weights/dual_t5_large_newds_v5/best_recovery/dual_model.pt",
+        "train_final_coverage.DATA": "/tmp/sae-wrapper-check-ddfu_26b/interplm_data/uniref50_5m",
+        "train_final_coverage.DEFAULT_OUTPUT": "/tmp/sae-wrapper-check-ddfu_26b/interpretability_interplm_projection/runs/final_coverage_w10240_lr2e-4_l10.04",
+        "train_screen.WORK": "/tmp/sae-wrapper-check-ddfu_26b",
+        "train_screen.DATA": "/tmp/sae-wrapper-check-ddfu_26b/interplm_data/uniref50_5m",
+        "train_screen.CHECKPOINT": "/tmp/sae-wrapper-check-ddfu_26b/model_weights/dual_t5_large_newds_v5/best_recovery/dual_model.pt",
+        "train_screen.MODEL_CONFIG": "/mnt/c/Users/QIN Zheng/Documents/ChatGPT/dualmodel/sae_archive_2026-12-11/SAE/dual_training_t5/t5config_large.json",
+        "train_screen.TOKENIZER": "/tmp/sae-wrapper-check-ddfu_26b/hf_weights/prot_t5_xl_uniref50",
+        "train_screen.DEFAULT_OUTPUT": "/tmp/sae-wrapper-check-ddfu_26b/interpretability_interplm_projection/runs/screen"
+      }
+    },
+    "build_validation_cache.py": {
+      "all_data_paths_rebased": true,
+      "paths": {
+        "build_validation_cache.WORK": "/tmp/sae-wrapper-check-ddfu_26b",
+        "build_validation_cache.LABEL_ROOT": "/tmp/sae-wrapper-check-ddfu_26b/interplm_data/swissprot_50k",
+        "build_validation_cache.CACHE_ROOT": "/tmp/sae-wrapper-check-ddfu_26b/interpretability_interplm_projection/cache",
+        "train_screen.WORK": "/tmp/sae-wrapper-check-ddfu_26b",
+        "train_screen.DATA": "/tmp/sae-wrapper-check-ddfu_26b/interplm_data/uniref50_5m",
+        "train_screen.CHECKPOINT": "/tmp/sae-wrapper-check-ddfu_26b/model_weights/dual_t5_large_newds_v5/best_recovery/dual_model.pt",
+        "train_screen.MODEL_CONFIG": "/mnt/c/Users/QIN Zheng/Documents/ChatGPT/dualmodel/sae_archive_2026-12-11/SAE/dual_training_t5/t5config_large.json",
+        "train_screen.TOKENIZER": "/tmp/sae-wrapper-check-ddfu_26b/hf_weights/prot_t5_xl_uniref50",
+        "train_screen.DEFAULT_OUTPUT": "/tmp/sae-wrapper-check-ddfu_26b/interpretability_interplm_projection/runs/screen"
+      }
+    },
+    "evaluate_locked_test.py": {
+      "all_data_paths_rebased": true,
+      "paths": {
+        "train_screen.WORK": "/tmp/sae-wrapper-check-ddfu_26b",
+        "train_screen.DATA": "/tmp/sae-wrapper-check-ddfu_26b/interplm_data/uniref50_5m",
+        "train_screen.CHECKPOINT": "/tmp/sae-wrapper-check-ddfu_26b/model_weights/dual_t5_large_newds_v5/best_recovery/dual_model.pt",
+        "train_screen.MODEL_CONFIG": "/mnt/c/Users/QIN Zheng/Documents/ChatGPT/dualmodel/sae_archive_2026-12-11/SAE/dual_training_t5/t5config_large.json",
+        "train_screen.TOKENIZER": "/tmp/sae-wrapper-check-ddfu_26b/hf_weights/prot_t5_xl_uniref50",
+        "train_screen.DEFAULT_OUTPUT": "/tmp/sae-wrapper-check-ddfu_26b/interpretability_interplm_projection/runs/screen",
+        "evaluate_validation20.WORK": "/tmp/sae-wrapper-check-ddfu_26b",
+        "evaluate_validation20.CACHE": "/tmp/sae-wrapper-check-ddfu_26b/interpretability_interplm_projection/cache/validation20"
+      }
+    }
+  },
+  "synthetic_cpu_update": {
+    "input_shape": [
+      9,
+      1024
+    ],
+    "dictionary_size": 16,
+    "metrics_identical": true,
+    "all_parameters_bitwise_equal": true,
+    "metrics": {
+      "step": 1.0,
+      "loss": 31.915874481201172,
+      "reconstruction": 31.75100326538086,
+      "l1": 4.121791362762451,
+      "l0": 6.777777671813965,
+      "fve": -0.12320983409881592,
+      "lr": 0.0002,
+      "l1_scale": 0.04
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "real": {
+    "rows": 449,
+    "eligible": 335,
+    "nonaa": 224,
+    "mean_all": 0.13032622916282988,
+    "mean_nonaa": 0.12052787308897835,
+    "max_f1_recalculation_error": 0.0,
+    "sha256": "2d8842402104a7dae98dc1e1a3f027be3c9d32b1bea6565427c278ab3657ea3b",
+    "manifest_hash_matches": true
+  },
+  "random_seed1701": {
+    "rows": 449,
+    "eligible": 335,
+    "nonaa": 224,
+    "mean_all": 0.08955104252110771,
+    "mean_nonaa": 0.043806491729476,
+    "max_f1_recalculation_error": 0.0,
+    "sha256": "11ef1a873ed6e1c0cf459389dd1abf79bf039eb5f52c43f698fadcf6ee2fed89",
+    "manifest_hash_matches": true
+  },
+  "Q9SUV6": {
+    "structure_sha256": "0f5a5d56eaee86bfe911aa8d089ce69694bb81c77b882addd1cdd5cedcd91b9d",
+    "short_contacts": [
+      {
+        "a": 46,
+        "b": 83,
+        "distance": 2.0106839632324123
+      },
+      {
+        "a": 57,
+        "b": 69,
+        "distance": 2.0187533281706314
+      },
+      {
+        "a": 70,
+        "b": 106,
+        "distance": 2.043336976614479
+      },
+      {
+        "a": 85,
+        "b": 114,
+        "distance": 2.028227551336388
+      }
+    ],
+    "annotated_pairs": [
+      {
+        "a": 46,
+        "b": 85,
+        "distance": 9.746114405238634
+      },
+      {
+        "a": 57,
+        "b": 69,
+        "distance": 2.0187533281706314
+      },
+      {
+        "a": 70,
+        "b": 106,
+        "distance": 2.043336976614479
+      },
+      {
+        "a": 83,
+        "b": 114,
+        "distance": 10.783908428765518
+      }
+    ],
+    "annotation_pair_matches": 2
+  },
+  "Q0JB88": {
+    "structure_sha256": "1218248c4c2659ffa5cef0f37e21b99610f64fede7260d49e42e399e1681718f",
+    "sites": [
+      {
+        "residues": [
+          146,
+          149,
+          205,
+          208
+        ],
+        "ligand_centroid_distances": [
+          2.2035181670456003,
+          2.2424774943129275,
+          2.3896080876369683,
+          2.278272440359142
+        ]
+      },
+      {
+        "residues": [
+          162,
+          165,
+          189,
+          192
+        ],
+        "ligand_centroid_distances": [
+          2.1743181977346357,
+          2.2283703967249275,
+          2.3773140568717452,
+          2.2585068352785616
+        ]
+      }
+    ]
+  }
+}

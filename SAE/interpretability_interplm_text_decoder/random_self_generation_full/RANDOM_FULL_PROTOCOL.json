@@ -1,0 +1,53 @@
+{
+  "status": "frozen_before_16_worker_submission",
+  "purpose": "Autonomous shuffled-text-decoder token generation for subsequent local Layer-24 SAE replay and training",
+  "split": "training only; validation20 pilot is separate; full validation requires a later self-token corpus; test sealed",
+  "protein_inputs": {
+    "bundle": "SAE/server_bundle_v1/data/eligible_sequences",
+    "eligible_proteins": 4393928,
+    "length_rule": "0 < full protein length < 511; no truncation",
+    "source": "same accession-hash 128-shard train corpus used by real generation"
+  },
+  "model": {
+    "checkpoint_sha256": "f11f6295794d027e03d6844d5b6d685641ca04d3558536416663ffddaa0b4067",
+    "protein_encoder_projection": "trained checkpoint, unchanged",
+    "text_decoder": "independent within-tensor value permutation of all unique shared embedding, 24 decoder blocks, final norm and untied LM head parameters",
+    "random_seed": 1701,
+    "expected_postcast_fp16_weight_fingerprint_sha256": "f2a5cbd07d942282827bf1040580e1b3a3872490958bb65516fbdc8689c926a4",
+    "fingerprint_gate": "each worker must match the full ordered fp16 parameter byte SHA256 before generating any tokens"
+  },
+  "generation": {
+    "input": "protein sequence only, no true text or annotation",
+    "decoding": "greedy autoregressive, each random decoder output becomes its own next-step prefix",
+    "max_length_including_start": 512,
+    "batch_size": 512,
+    "proteins_per_chunk": 512,
+    "workers": 16,
+    "worker_resource": "one idle H200 rjob per worker",
+    "shards_per_worker": 8,
+    "storage": "SAE/outputs_16w/decoder_layer24_random_self_tokens_v1_full_b512",
+    "saved": "uint16 token IDs, uint64 offsets, accession and sequence hashes, EOS/length-cap, config/code/checkpoint/weight fingerprints; no activation tensors"
+  },
+  "smoke_gate": {
+    "server_environment_torch": "2.6.0+cu124",
+    "local_environment_torch": "2.7.1+cu128",
+    "weights_equal_by_fingerprint": true,
+    "h200_batch512_proteins": 512,
+    "server_local_same_proteins": 512,
+    "server_local_whole_token_sequence_equal": 508,
+    "server_local_matching_token_positions": 261203,
+    "server_local_compared_token_positions": 261632,
+    "server_nonpad_proteins": 20,
+    "server_eos_count": 0,
+    "interpretation": "Exact shuffled weights but small output differences across H200 and RTX5080/software; token-to-activation replay must be audited, not assumed exact."
+  },
+  "downstream_analysis_lock": {
+    "primary_sae_positions": "random decoder's own emitted non-PAD non-EOS positions",
+    "primary_validation_denominator": "all eligible validation proteins, with zero feature maxima where random generation has no non-PAD position; never drop those proteins from the principal comparison",
+    "secondary": "separately report all-decoding-step random SAE and the conditional common-coverage subset, clearly marked as sensitivity analyses",
+    "controlled_hyperparameters": "use the real-selected 10240 width, LR 0.0002, L1 0.07 when making the primary controlled comparison; feature and threshold locks are arm-specific on full validation",
+    "concepts": "same official 449 meanings and eligibility/threshold procedure as real",
+    "test": "sealed until full validation locks exist for both arms"
+  },
+  "test_accessed": false
+}

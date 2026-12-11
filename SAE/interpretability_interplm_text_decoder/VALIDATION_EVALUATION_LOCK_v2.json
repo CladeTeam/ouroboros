@@ -1,0 +1,61 @@
+{
+  "status": "frozen_before_validation_feature_scoring",
+  "protocol_version": "decoder-layer24-validation-evaluation-v2",
+  "supersedes": "VALIDATION_EVALUATION_LOCK_v1.json",
+  "reason_for_revision": "The 20% hyperparameter screen must derive concept support eligibility from the prespecified 20% subset alone, without inspecting the remaining 80% of validation labels.",
+  "split": "validation",
+  "test_accessed": false,
+  "sequence_scope": {
+    "rule": "0 < full protein length < 511; no truncation",
+    "eligible_validation_proteins": 21045,
+    "sequence_bundle_manifest_sha256": "d899bb3847f9ea95ea62abf5eda7f182a89c1827fa2019bde2e9e069a37b16d5"
+  },
+  "validation20": {
+    "selection_rule": "uint64_be(SHA256(accession)[0:8]) modulo 5 == 0",
+    "proteins": 4160,
+    "purpose": "shared SAE hyperparameter selection only"
+  },
+  "biology_targets": {
+    "inventory": "449 InterPLM official-semantics concepts",
+    "protein_truth": "positive iff at least one residue in the protein has the official concept",
+    "eligibility_rule": "positive_domains > 10 OR positive_residues > 1500; AA-level domains equal residues",
+    "validation20_eligibility_scope": "apply the eligibility rule using validation20 labels only",
+    "validation20_eligible_concepts": 95,
+    "validation20_eligible_non_aa_concepts": 47,
+    "full_validation_eligibility_scope": "computed from all complete validation labels in the sealed target cache; used only for post-selection full-validation feature-concept-threshold locking, never for validation20 candidate ranking",
+    "full_validation_eligible_concepts": 335,
+    "full_validation_eligible_non_aa_concepts": 224,
+    "score_eligible_rule": "scope eligible AND at least one positive and one negative protein in that same scope",
+    "target_cache_manifest_sha256": "6e88a140366f55fd19e24670f52f994926152c48aab047ac1e256243f2784532"
+  },
+  "paired_replay": {
+    "inputs": "identical proteins, saved real-model token prefixes and content masks for real and fully shuffled-decoder arms",
+    "mismatch_policy": "keep every saved content-token position and count replay mismatches separately",
+    "random_decoder_seed": 1701,
+    "sae_seed": 17
+  },
+  "feature_scoring": {
+    "protein_aggregation": "maximum SAE activation over generated content-token positions",
+    "zero_content_token_rule": "if greedy generation emits EOS immediately, the protein has no content-token positions and receives an all-zero feature vector",
+    "feature_normalization": "divide each feature by its own maximum on the matching validation scope; clamp denominator to 1e-12",
+    "thresholds": [0.0, 0.15, 0.5, 0.6, 0.8],
+    "per_concept_selection": "maximize protein-level F1 over all SAE features and frozen thresholds"
+  },
+  "hyperparameter_selection": {
+    "primary": "descending real-arm mean best F1 over validation20 score-eligible concepts",
+    "tie_breaker": "descending real-arm mean best F1 over validation20 score-eligible non-AA concepts",
+    "random_arm_role": "negative-control diagnostic only; it cannot select a separate configuration",
+    "final_constraint": "one shared dictionary width, learning rate, L1 penalty, SAE seed and data order for both full-corpus arms"
+  },
+  "full_validation": {
+    "purpose": "lock feature-concept-threshold triples separately within each arm using the same concepts, aggregation, normalization and threshold grid",
+    "generated_text_mapping": "separate endpoint governed by TEXT_CONCEPT_MAPPING_SPEC.md; not substituted for feature-biology scoring"
+  },
+  "code_sha256": {
+    "build_validation_protein_concept_cache.py": "e27ab379550ae08563e1f4b14de3d69aa1404c62365e208aec08303d5e64135e",
+    "audit_extended_paired_screens.py": "b972c22fa0a8d7cf4df3b6e55cc327cd4177d9495c0cd85b8754f055454d3499",
+    "server_generate_eval_tokens.py": "caeb2dce4a80b49466947e5302c1a38cbcccf5865f9933fa2a77d6fd492e8e06",
+    "collect_validation_feature_maxima.py": "15117053465e9ea478ba4d88d0662e60ec8e499fb4bbea7cbbae6636b8274543",
+    "evaluate_validation_feature_maxima.py": "5f167ba8535ae164e2651b02e844438e92df07dfe90fad5ed19175ab2c99f2cb"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "frozen_before_validation_token_curve_inspection",
+  "frozen_at_local_date": "2026-09-15",
+  "purpose": "Choose trace panels for validation-selected showcase feature--concept rows without selecting by the visual shape or phrase-relative peak location.",
+  "positive_showcase_cases": {
+    "count_per_feature_concept": 2,
+    "eligibility": [
+      "validation partition == mapping_eval80",
+      "official concept truth == true",
+      "frozen text rule has at least one accepted phrase occurrence"
+    ],
+    "ranking": [
+      "descending frozen normalized per-protein feature maximum",
+      "ascending accession"
+    ],
+    "selection_ignores": [
+      "peak token position",
+      "pre/phrase/post activation values",
+      "curve appearance",
+      "all test outputs"
+    ]
+  },
+  "boundary_showcase_cases": {
+    "count": 2,
+    "eligibility": [
+      "validation partition == mapping_eval80",
+      "official concept truth == true",
+      "no frozen text-rule phrase occurrence for the concept"
+    ],
+    "ranking": [
+      "descending frozen normalized per-protein feature maximum",
+      "ascending accession"
+    ]
+  },
+  "test_policy": "No test case may replace a validation-selected display case; test evidence is aggregate unless the same accession identity happens to exist independently."
+}
