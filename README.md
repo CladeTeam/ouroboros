@@ -20,7 +20,9 @@ Code for the Ouroboros paper. Ouroboros learns to translate between amino-acid s
 
 ## Quickstart
 
-Use Python 3.10 or later and run from the repository root. All examples below use **Ouroboros-1.2B**.
+The current Large release is **Ouroboros-1.3B (Large Fix)**, replacing Large V5 for general inference. It uses the final selected FIX qkvo checkpoint, independent encoder/decoder FFNs, and a reverse projection equal to the forward projection transpose. The 1.3B label is the release name; the training architecture has 1,242,241,024 independent parameters. Historical paper results and the SAE archive retain their original checkpoint provenance.
+
+Use Python 3.10 or later and run from the repository root. General backbone examples below use **Ouroboros-1.3B (Large Fix)**. The PETase preset uses its pinned original Large V5 backbone.
 
 ```bash
 git clone https://github.com/CladeTeam/ouroboros.git
@@ -30,23 +32,25 @@ python -m pip install -e .
 
 ### Download weights
 
-Checkpoint binaries and tokenizer files are hosted on Hugging Face and are excluded from Git. Download the default 1.2B model and its tokenizers with the provided script.
+Checkpoint binaries and tokenizer files are hosted on Hugging Face and are excluded from Git. Download the default 1.3B model and its tokenizers with the provided script.
 
 ```bash
-python scripts/download_weights.py --model Ouroboros-1.2B
+python scripts/download_weights.py --model Ouroboros-1.3B
 ```
 
-For the PETase preset, download its adapter as well. This also retrieves the pinned 1.2B backbone required by the adapter.
+For the PETase preset, download its adapter as well. This also retrieves the pinned original 1.2B Large V5 backbone required by the adapter, separately from Large Fix.
 
 ```bash
 python scripts/download_weights.py --model Ouroboros-1.2B-PETase
 ```
 
-Use `--model all` to download all four backbones and the adapter. The script stores files under `weights/` by default and verifies cached downloads using SHA-256 manifests. For other model sizes, see [Model sizes and GPU memory](#model-sizes-and-gpu-memory).
+Use `--model all` to download all four current backbones, the adapter, and its pinned legacy backbone. The script stores files under `weights/` by default and verifies cached downloads using SHA-256 manifests. For other model sizes, see [Model sizes and GPU memory](#model-sizes-and-gpu-memory).
 
 ```text
 weights/
-├── Ouroboros-1.2B/
+├── Ouroboros-1.3B/
+│   └── model.safetensors
+├── Ouroboros-1.2B/         # pinned Large V5, downloaded for PETase only
 │   └── model.safetensors
 ├── tokenizers/
 │   ├── protein/
@@ -61,7 +65,7 @@ weights/
 Annotate the six bundled PETase and cutinase sequences. Each output record contains the input `id` and its predicted `annotations`.
 
 ```bash
-ouroboros --task prot2text --model Ouroboros-1.2B \
+ouroboros --task prot2text --model Ouroboros-1.3B \
   --input examples/petase_train_6.json \
   --output outputs/petase_annotations.json
 ```
@@ -71,14 +75,14 @@ ouroboros --task prot2text --model Ouroboros-1.2B \
 Generate a sequence for each description in the bundled prompt file, using the base model without an adapter.
 
 ```bash
-ouroboros --task text2prot --model Ouroboros-1.2B \
+ouroboros --task text2prot --model Ouroboros-1.3B \
   --input examples/petase_tier1.json \
   --output outputs/text2prot.json
 ```
 
 ### PETase generation
 
-Run the [bundled PETase prompt](examples/petase_tier1.json) with the 1.2B backbone and PETase adapter. The output stores the proposed amino-acid sequences in `sequences`.
+Run the [bundled PETase prompt](examples/petase_tier1.json) with the original 1.2B backbone and PETase adapter. The output stores the proposed amino-acid sequences in `sequences`.
 
 ```bash
 ./quickstart.sh petase --output outputs/petase.json
@@ -93,7 +97,7 @@ Run the [bundled PETase prompt](examples/petase_tier1.json) with the 1.2B backbo
 Use the installed `ouroboros` CLI for batch jobs. This example uses the same six sequences as the Quickstart with a batch size of four. For your own annotation runs, point `--input` at a JSON array in the [P2T input format](#data-formats).
 
 ```bash
-ouroboros --task prot2text --model Ouroboros-1.2B \
+ouroboros --task prot2text --model Ouroboros-1.3B \
   --input examples/petase_train_6.json \
   --output outputs/p2t_batch.json \
   --device cuda --batch-size 4
@@ -109,7 +113,7 @@ ouroboros --task prot2text --model Ouroboros-1.2B \
 For multiple descriptions, use the same CLI with `--task text2prot`. This example processes the three tier prompts in batches of two and returns one candidate per description with default sampling settings.
 
 ```bash
-ouroboros --task text2prot --model Ouroboros-1.2B \
+ouroboros --task text2prot --model Ouroboros-1.3B \
   --input examples/petase_prompts.json \
   --output outputs/t2p_batch.json \
   --device cuda --batch-size 2
@@ -145,24 +149,24 @@ For a baseline without sampling, use `--decode greedy --num-beams 1 --num-return
 | [Ouroboros-92M](https://huggingface.co/CladeTeam/Ouroboros-92M) | 0.62 GB (FP32) | ~0.23 GiB | 2 GiB |
 | [Ouroboros-365M](https://huggingface.co/CladeTeam/Ouroboros-365M) | 1.99 GB (FP32) | ~0.84 GiB | 4 GiB |
 | [Ouroboros-770M](https://huggingface.co/CladeTeam/Ouroboros-770M) | 3.89 GB (FP32) | ~1.69 GiB | 6 GiB |
-| **[Ouroboros-1.2B](https://huggingface.co/CladeTeam/Ouroboros-1.2B)** | 3.09 GB (FP16) | ~2.76 GiB | 8 GiB |
+| **[Ouroboros-1.3B](https://huggingface.co/CladeTeam/Ouroboros-1.3B)** | 6.18 GB (FP32) | ~2.76 GiB | 8 GiB |
 
-The [PETase LoRA adapter](https://huggingface.co/CladeTeam/Ouroboros-1.2B-PETase) is a separate artifact and requires the 1.2B backbone.
+The [PETase LoRA adapter](https://huggingface.co/CladeTeam/Ouroboros-1.2B-PETase) is a separate artifact and requires the original 1.2B Large V5 backbone at revision `9e468dd9f470a1969f9ca073cb29c573d1d53dbd`. The downloader pins that revision automatically; the existing PETase adapter cannot be applied to Large Fix.
 
 P2T loads the protein encoder and text decoder. Parameter estimates count shared weights once. The suggested VRAM values are planning budgets for **greedy P2T at batch size 1**, not benchmark results or minimum requirements. Measure peak memory before increasing batch size. These estimates do not cover T2P, PETase beam sampling, or LoRA training.
 
-Inference defaults to FP32, even for the 1.2B checkpoint stored in FP16. On a GPU with BF16 support, `--dtype bfloat16` roughly halves P2T parameter storage, but not all runtime memory.
+Large Fix is stored in FP32 and inference defaults to FP32. On a GPU with BF16 support, `--dtype bfloat16` roughly halves P2T parameter storage, but not all runtime memory.
 
 ## LoRA fine-tuning
 
 See the [PETase three-tier data example](docs/petase-three-tier.md) for how the paper paired PETases, cutinases, and broader hydrolase representatives with different levels of functional description, and how those pairs map to the bundled training format.
 
-The following two-step smoke test freezes the 1.2B backbone and trains small LoRA adapters on the bundled paired data. It uses both P2T and T2P objectives, weighted equally, and assumes a CUDA GPU with BF16 support. Six training pairs and two optimizer steps check the workflow, not model quality.
+The following two-step smoke test freezes the 1.3B backbone and trains small LoRA adapters on the bundled paired data. It uses both P2T and T2P objectives, weighted equally, and assumes a CUDA GPU with BF16 support. Six training pairs and two optimizer steps check the workflow, not model quality.
 
 ```bash
 python -m pip install -e '.[lora]'
 
-python scripts/train_lora.py --model Ouroboros-1.2B \
+python scripts/train_lora.py --model Ouroboros-1.3B \
   --task both --data examples/petase_train_6.json \
   --output outputs/petase_lora \
   --rank 4 --alpha 8 --max-steps 2 \
@@ -172,7 +176,7 @@ python scripts/train_lora.py --model Ouroboros-1.2B \
 The run saves `p_t5_model/`, `t_t5_model/`, and `ouroboros_adapter.json` under `outputs/petase_lora/`. Reload with the same backbone and select the inference direction. Both adapter folders are required because each task uses an encoder from one modality and a decoder from the other.
 
 ```bash
-ouroboros --task prot2text --model Ouroboros-1.2B \
+ouroboros --task prot2text --model Ouroboros-1.3B \
   --lora ./outputs/petase_lora --lora-direction prot2text \
   --input examples/petase_train_6.json \
   --output outputs/petase_annotations_lora.json
@@ -207,4 +211,4 @@ The [six paired PETase and cutinase records](examples/petase_train_6.json) show 
 | `tests/` | Tests for input handling, inference options, and checkpoints |
 | `weights/`, `outputs/` | Local model artifacts and run outputs, ignored by Git |
 
-Run `python -m unittest discover -s tests` for the lightweight input, CLI, and checkpoint checks. The bundled Hard500 examples are derived from UniProt data, attributed to the UniProt Consortium under [CC BY 4.0](https://www.uniprot.org/help/license).
+Run `python -m unittest discover -s tests` for the input, CLI, checkpoint, and release regression checks. The bundled Hard500 examples are derived from UniProt data, attributed to the UniProt Consortium under [CC BY 4.0](https://www.uniprot.org/help/license).
