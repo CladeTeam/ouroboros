@@ -9,7 +9,7 @@ from torch import nn
 from transformers import T5Config, T5ForConditionalGeneration, T5Tokenizer
 from transformers.modeling_outputs import BaseModelOutput
 
-from .models import DEFAULT_REVISIONS, MODELS, PROTEIN_TOKENIZER, TEXT_TOKENIZER
+from .models import LARGE_FIX_VARIANT, MODELS, PROTEIN_TOKENIZER, TEXT_TOKENIZER
 
 WEIGHT_FORMAT = "ouroboros-dual-v1"
 MAX_LENGTH = 512
@@ -76,8 +76,7 @@ def resolve_artifact(source: str, filename: str = "model.safetensors", revision=
         return result
     if path.is_absolute() or source.startswith(("./", "../")) or path.suffix in (".safetensors", ".pt"):
         raise FileNotFoundError(path)
-    return Path(hf_hub_download(repo_id=source, filename=filename,
-                               revision=revision or DEFAULT_REVISIONS.get(source)))
+    return Path(hf_hub_download(repo_id=source, filename=filename, revision=revision))
 
 
 def canonical_state(original):
@@ -107,6 +106,8 @@ def load_model(model_id, weights: Path, device="cpu", dtype=torch.float32, task=
             metadata = source.metadata() or {}
             if metadata.get("format") != WEIGHT_FORMAT or metadata.get("model_id") != model_id:
                 raise ValueError(f"{weights} is not a full dual checkpoint for {model_id}.")
+            if model_id == "Ouroboros-1.2B" and metadata.get("checkpoint_variant") != LARGE_FIX_VARIANT:
+                raise ValueError("The cached Large checkpoint is retired. Download the current Ouroboros-1.2B Large Fix weights.")
             if set(source.keys()) != full_spec.keys():
                 raise ValueError("The safetensors file does not contain a full dual checkpoint.")
             state = {key: source.get_tensor(key) for key in expected}
