@@ -9,7 +9,7 @@ from torch import nn
 from transformers import T5Config, T5ForConditionalGeneration, T5Tokenizer
 from transformers.modeling_outputs import BaseModelOutput
 
-from .models import MODELS, PROTEIN_TOKENIZER, TEXT_TOKENIZER
+from .models import DEFAULT_REVISIONS, MODELS, PROTEIN_TOKENIZER, TEXT_TOKENIZER
 
 WEIGHT_FORMAT = "ouroboros-dual-v1"
 MAX_LENGTH = 512
@@ -76,7 +76,8 @@ def resolve_artifact(source: str, filename: str = "model.safetensors", revision=
         return result
     if path.is_absolute() or source.startswith(("./", "../")) or path.suffix in (".safetensors", ".pt"):
         raise FileNotFoundError(path)
-    return Path(hf_hub_download(repo_id=source, filename=filename, revision=revision))
+    return Path(hf_hub_download(repo_id=source, filename=filename,
+                               revision=revision or DEFAULT_REVISIONS.get(source)))
 
 
 def canonical_state(original):

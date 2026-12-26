@@ -9,7 +9,7 @@ import sys
 import time
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from ouroboros.models import MODELS, PROTEIN_TOKENIZER, TEXT_TOKENIZER
+from ouroboros.models import DEFAULT_REVISIONS, MODELS, PROTEIN_TOKENIZER, RELEASE_MODELS, TEXT_TOKENIZER
 
 REPOS = {name: f"CladeTeam/{name}" for name in MODELS}
 ADAPTER = "Ouroboros-1.2B-PETase"
@@ -60,6 +60,7 @@ def verify_local(directory):
 
 
 def download(repo, directory, allowed, required, revision=None, offline=False):
+    revision = revision or DEFAULT_REVISIONS.get(repo)
     manifest_path = directory / "download_manifest.json"
     refresh = False
     saved = None
@@ -117,7 +118,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     if args.revision and args.model == "all":
         parser.error("Use --revision with one selected model; all repositories have separate revisions.")
-    selected = list(REPOS) if args.model == "all" else [args.model]
+    selected = [*RELEASE_MODELS, ADAPTER] if args.model == "all" else [args.model]
     for name in selected:
         adapter = name == ADAPTER
         revision = args.revision if name == args.model else None
