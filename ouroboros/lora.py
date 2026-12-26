@@ -7,6 +7,8 @@ import torch
 from huggingface_hub import snapshot_download
 from safetensors import safe_open
 
+from .models import RETIRED_LARGE_REVISION
+
 
 def resolve_adapter(source, revision=None):
     path = Path(source).expanduser()
@@ -25,10 +27,13 @@ def merge_adapter(model, model_id, directory, direction="text2prot"):
     directory = Path(directory)
     manifest = directory / "ouroboros_adapter.json"
     if manifest.exists():
-        if json.loads(manifest.read_text())["model"] != model_id:
+        metadata = json.loads(manifest.read_text())
+        if metadata.get("status") == "pending_backbone_update" or metadata.get("base_model_revision") == RETIRED_LARGE_REVISION:
+            raise ValueError("This PETase adapter requires retired Large V5 and is awaiting replacement; it is incompatible with the current Large Fix backbone.")
+        if metadata["model"] != model_id:
             raise ValueError("Adapter and backbone model sizes do not match.")
-    elif model_id != "Ouroboros-1.2B":
-        raise ValueError("Legacy PETase adapters require Ouroboros-1.2B. New adapters need ouroboros_adapter.json.")
+    else:
+        raise ValueError("Adapters require ouroboros_adapter.json identifying their backbone. Legacy PETase adapters are awaiting replacement.")
     pending = []
     for scope in ("p_t5_model", "t_t5_model"):
         base = directory / scope

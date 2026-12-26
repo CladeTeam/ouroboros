@@ -1,22 +1,19 @@
 # Downloaded weights
 
-From the repository root, run `./quickstart.sh download --model all` to download the four current backbones, the pinned legacy backbone, PETase adapter, and tokenizers from Hugging Face. Choose a single model name to download only that artifact. `--model Ouroboros-1.2B-PETase` also downloads its required 1.2B backbone.
-
-The resulting layout is:
+Run `./quickstart.sh download --model all` from the repository root to download the four paper-named backbones, adapter artifacts, and tokenizers. Use `--model Ouroboros-1.2B` for the Large backbone alone.
 
 ```text
 weights/
   Ouroboros-92M/model.safetensors
   Ouroboros-365M/model.safetensors
   Ouroboros-770M/model.safetensors
-  Ouroboros-1.3B/model.safetensors
-  Ouroboros-1.2B/model.safetensors  # pinned Large V5 for PETase only
+  Ouroboros-1.2B/model.safetensors
   Ouroboros-1.2B-PETase/
     p_t5_model/{adapter_config.json,adapter_model.safetensors}
     t_t5_model/{adapter_config.json,adapter_model.safetensors}
   tokenizers/{protein,text}/
 ```
 
-Each artifact directory includes `download_manifest.json` with the source repository, pinned revision, filenames, sizes, and SHA256 hashes. `--offline` verifies downloaded artifacts without network access. Downloads and local outputs are ignored by Git.
+Each artifact directory includes `download_manifest.json` with repository, revision, filenames, sizes, and SHA256 hashes. Online downloads check the selected Hub revision, and `--offline` verifies local artifacts. Retired Large V5 caches are rejected. The PETase artifacts remain hosted while adaptation is completed; the downloader never fetches their retired backbone. Compatible adapters download their pinned backbone unless `--skip-base-model` is used.
 
-`Ouroboros-1.3B` is the current Large Fix release. `Ouroboros-1.2B` remains available through the original pinned revision for the existing PETase adapter. It is not an alias for Large Fix.
+Weights and local outputs are ignored by Git.
