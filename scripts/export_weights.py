@@ -8,8 +8,11 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import torch
-from ouroboros.inference import WEIGHT_FORMAT, Ouroboros, canonical_state
-from ouroboros.models import LARGE_FIX_VARIANT, MODELS
+from ouroboros.inference import (
+    WEIGHT_FORMAT, Ouroboros, attention_aliases, canonical_state,
+    checkpoint_state_dict, validate_fix_weights,
+)
+from ouroboros.models import FIX_MODELS, LARGE_FIX_VARIANT, MODELS
 
 
 def write_safetensors(state, output, metadata):
@@ -47,15 +50,16 @@ def main():
     original = torch.load(args.source, map_location="cpu", weights_only=True, mmap=True)
     state = canonical_state(original)
     with torch.device("meta"):
-        spec = Ouroboros(args.model).state_dict()
+        model = Ouroboros(args.model)
+        spec = checkpoint_state_dict(model)
     if state.keys() != spec.keys() or any(state[k].shape != spec[k].shape for k in spec):
         raise ValueError("Checkpoint architecture does not match the requested model.")
     args.output.parent.mkdir(parents=True, exist_ok=True)
     # Serialize aliases explicitly, one tensor at a time, retaining source precision.
     metadata = {"format": WEIGHT_FORMAT, "model_id": args.model}
+    if args.model in FIX_MODELS:
+        validate_fix_weights(state.__getitem__, attention_aliases(model))
     if args.model == "Ouroboros-1.2B":
-        if not torch.equal(state["fc_t2p.weight"], state["fc_p2t.weight"].T):
-            raise ValueError("The current Large release requires the FIX transpose projection, not Large V5.")
         metadata["checkpoint_variant"] = LARGE_FIX_VARIANT
     write_safetensors(state, args.output, metadata)
     print(f"Exported {args.model} to {args.output}")
