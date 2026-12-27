@@ -1,18 +1,82 @@
 """Bidirectional inference matching the paper's full-sequence conditioning."""
 
 from pathlib import Path
+import weakref
 
 import torch
 from huggingface_hub import hf_hub_download
 from safetensors import safe_open
 from torch import nn
+from torch.nn import functional as F
 from transformers import T5Config, T5ForConditionalGeneration, T5Tokenizer
 from transformers.modeling_outputs import BaseModelOutput
 
-from .models import LARGE_FIX_VARIANT, MODELS, PROTEIN_TOKENIZER, TEXT_TOKENIZER
+from .models import LARGE_FIX_VARIANT, MODELS, PROTEIN_TOKENIZER, T5_DEFAULTS, TEXT_TOKENIZER
 
 WEIGHT_FORMAT = "ouroboros-dual-v1"
 MAX_LENGTH = 512
+
+
+class TransposeLinear(nn.Module):
+    """Use the forward projection's live transpose without a second Parameter."""
+
+    def __init__(self, source):
+        super().__init__()
+        object.__setattr__(self, "_source_ref", weakref.ref(source))
+
+    @property
+    def weight(self):
+        source = self._source_ref()
+        if source is None:
+            raise RuntimeError("Forward projection no longer exists.")
+        return source.weight.T
+
+    def forward(self, inputs):
+        return F.linear(inputs, self.weight)
+
+
+def attention_aliases(model):
+    """Yield the encoder/decoder parameter pairs tied in FIX, excluding FFNs."""
+    for scope in ("p_t5_model", "t_t5_model"):
+        stack = getattr(model, scope)
+        if not hasattr(stack, "encoder") or not hasattr(stack, "decoder"):
+            continue
+        for index in range(len(stack.encoder.block)):
+            for suffix in ("SelfAttention.q.weight", "SelfAttention.k.weight",
+                           "SelfAttention.v.weight", "SelfAttention.o.weight", "layer_norm.weight"):
+                yield (f"{scope}.encoder.block.{index}.layer.0.{suffix}",
+                       f"{scope}.decoder.block.{index}.layer.0.{suffix}")
+
+
+def restore_attention_aliases(model):
+    for encoder, decoder in attention_aliases(model):
+        module, _, name = decoder.rpartition(".")
+        setattr(model.get_submodule(module), name, model.get_parameter(encoder))
+
+
+def checkpoint_state_dict(model):
+    """Keep the published dual-v1 schema, which materializes the reverse FC."""
+    state = model.state_dict()
+    if isinstance(model.fc_t2p, TransposeLinear):
+        state["fc_t2p.weight"] = model.fc_t2p.weight
+    return state
+
+
+def validate_fix_weights(get_tensor, shared_pairs):
+    for encoder, decoder in shared_pairs:
+        if not torch.equal(get_tensor(encoder), get_tensor(decoder)):
+            raise ValueError(f"FIX shared attention weights differ: {encoder} and {decoder}.")
+    if not torch.equal(get_tensor("fc_t2p.weight"), get_tensor("fc_p2t.weight").T):
+        raise ValueError("FIX reverse projection must equal the forward projection transpose.")
+
+
+def restore_embedding_aliases(model):
+    for stack in (model.p_t5_model, model.t_t5_model):
+        if hasattr(stack, "encoder"):
+            stack.encoder.embed_tokens = stack.shared
+        if hasattr(stack, "decoder"):
+            stack.decoder.embed_tokens = stack.shared
+        stack.lm_head.weight = stack.shared.weight
 
 
 class Ouroboros(nn.Module):
@@ -20,15 +84,18 @@ class Ouroboros(nn.Module):
         super().__init__()
         arch = MODELS[model_id]
         common = dict(
-            d_model=arch.width, d_ff=arch.ff_width, d_kv=64, num_heads=arch.heads,
+            T5_DEFAULTS,
+            d_model=arch.width, d_ff=arch.ff_width, num_heads=arch.heads,
             num_layers=arch.layers, num_decoder_layers=arch.layers,
-            decoder_start_token_id=0, pad_token_id=0, eos_token_id=1,
-            feed_forward_proj="relu", tie_word_embeddings=True,
         )
         self.p_t5_model = T5ForConditionalGeneration(T5Config(vocab_size=128, **common))
         self.t_t5_model = T5ForConditionalGeneration(T5Config(vocab_size=32128, **common))
         self.fc_p2t = nn.Linear(arch.width, arch.width, bias=False)
-        self.fc_t2p = nn.Linear(arch.width, arch.width, bias=False)
+        if model_id == "Ouroboros-1.2B":
+            self.fc_t2p = TransposeLinear(self.fc_p2t)
+            restore_attention_aliases(self)
+        else:
+            self.fc_t2p = nn.Linear(arch.width, arch.width, bias=False)
 
     @torch.inference_mode()
     def predict(self, rows, task, protein_tokenizer, text_tokenizer, generation):
@@ -93,7 +160,8 @@ def canonical_state(original):
 def load_model(model_id, weights: Path, device="cpu", dtype=torch.float32, task=None):
     with torch.device("meta"):
         model = Ouroboros(model_id)
-    full_spec = model.state_dict()
+    full_spec = checkpoint_state_dict(model)
+    shared_pairs = list(attention_aliases(model)) if model_id == "Ouroboros-1.2B" else []
     if task == "text2prot":
         del model.p_t5_model.encoder
         del model.t_t5_model.decoder
@@ -110,12 +178,16 @@ def load_model(model_id, weights: Path, device="cpu", dtype=torch.float32, task=
                 raise ValueError("The cached Large checkpoint is retired. Download the current Ouroboros-1.2B Large Fix weights.")
             if set(source.keys()) != full_spec.keys():
                 raise ValueError("The safetensors file does not contain a full dual checkpoint.")
+            if model_id == "Ouroboros-1.2B":
+                validate_fix_weights(source.get_tensor, shared_pairs)
             state = {key: source.get_tensor(key) for key in expected}
     else:
         # Only use .pt with trusted original checkpoints. Public Hub releases use safetensors.
         original = canonical_state(torch.load(weights, map_location="cpu", weights_only=True, mmap=True))
         if original.keys() != full_spec.keys():
             raise ValueError("The original checkpoint does not contain the full dual model.")
+        if model_id == "Ouroboros-1.2B":
+            validate_fix_weights(original.__getitem__, shared_pairs)
         state = {key: original[key] for key in expected}
         del original
     if expected.keys() != state.keys():
@@ -125,14 +197,16 @@ def load_model(model_id, weights: Path, device="cpu", dtype=torch.float32, task=
         if value.shape != expected[name].shape or not value.is_floating_point():
             raise ValueError(f"Invalid tensor shape or dtype for {name}.")
     model.load_state_dict(state, strict=True, assign=True)
-    # Restore embedding aliases without changing learned directional projections.
-    for stack in (model.p_t5_model, model.t_t5_model):
-        if hasattr(stack, "encoder"):
-            stack.encoder.embed_tokens = stack.shared
-        if hasattr(stack, "decoder"):
-            stack.decoder.embed_tokens = stack.shared
-        stack.lm_head.weight = stack.shared.weight
-    return model.to(device=device, dtype=dtype).eval()
+    # assign=True replaces Parameters, so restore the FIX identities after loading.
+    if model_id == "Ouroboros-1.2B":
+        restore_attention_aliases(model)
+    restore_embedding_aliases(model)
+    model.to(device=device, dtype=dtype)
+    # Device/dtype conversions may replace Parameters; preserve aliases afterwards too.
+    if model_id == "Ouroboros-1.2B":
+        restore_attention_aliases(model)
+    restore_embedding_aliases(model)
+    return model.eval()
 
 
 def load_tokenizers(protein=PROTEIN_TOKENIZER, text=TEXT_TOKENIZER):
