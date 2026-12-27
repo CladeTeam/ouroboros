@@ -22,6 +22,7 @@ MODELS = {
 LARGE_FIX_VARIANT = "large-qkvo-fix-final-best"
 RETIRED_LARGE_REVISION = "9e468dd9f470a1969f9ca073cb29c573d1d53dbd"
 RELEASE_MODELS = tuple(MODELS)
+FIX_MODELS = frozenset(RELEASE_MODELS)
 
 # Explicitly match the FIX T5 configs instead of inheriting library defaults.
 T5_DEFAULTS = {

@@ -20,9 +20,9 @@ Code for the Ouroboros paper. Ouroboros learns to translate between amino-acid s
 
 ## Quickstart
 
-The Large model is **Ouroboros-1.2B**, following the paper's naming convention. It has 24 encoder/decoder layers per modality, width 1024, FFN width 4096, and 16 attention heads. Within each modality, encoder and decoder self-attention Q/K/V/O and attention LayerNorm parameters are shared; FFNs remain independent. The reverse cross-modal projection uses the forward projection's live transpose. The architecture has 1,242,241,024 independent parameters.
+The Large model is **Ouroboros-1.2B**, following the paper's naming convention. It has 24 encoder layers and 24 decoder layers per modality, width 1024, FFN width 4096, and 16 attention heads. Within each modality, encoder and decoder self-attention Q/K/V/O and attention LayerNorm parameters are shared; FFNs remain independent. The reverse cross-modal projection uses the forward projection's live transpose. The architecture has 1,242,241,024 independent parameters.
 
-The runtime restores these parameter identities after loading and device/dtype conversion. The published `ouroboros-dual-v1` checkpoint stores explicit copies of shared tensors and the reverse projection; the loader validates those copies before restoring sharing. PETase LoRA retains separate encoder/decoder adapter updates when merged.
+All four published model sizes use this sharing strategy. The runtime restores parameter identities after loading and device/dtype conversion. The published `ouroboros-dual-v1` checkpoint stores explicit copies of shared tensors and the reverse projection; the loader validates those copies before restoring sharing. PETase LoRA retains separate encoder/decoder adapter updates when merged.
 
 Use Python 3.10 or later and run from the repository root. The examples below use **Ouroboros-1.2B**.
 

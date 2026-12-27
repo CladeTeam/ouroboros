@@ -12,7 +12,7 @@ from ouroboros.inference import (
     WEIGHT_FORMAT, Ouroboros, attention_aliases, canonical_state,
     checkpoint_state_dict, validate_fix_weights,
 )
-from ouroboros.models import LARGE_FIX_VARIANT, MODELS
+from ouroboros.models import FIX_MODELS, LARGE_FIX_VARIANT, MODELS
 
 
 def write_safetensors(state, output, metadata):
@@ -57,8 +57,9 @@ def main():
     args.output.parent.mkdir(parents=True, exist_ok=True)
     # Serialize aliases explicitly, one tensor at a time, retaining source precision.
     metadata = {"format": WEIGHT_FORMAT, "model_id": args.model}
-    if args.model == "Ouroboros-1.2B":
+    if args.model in FIX_MODELS:
         validate_fix_weights(state.__getitem__, attention_aliases(model))
+    if args.model == "Ouroboros-1.2B":
         metadata["checkpoint_variant"] = LARGE_FIX_VARIANT
     write_safetensors(state, args.output, metadata)
     print(f"Exported {args.model} to {args.output}")

@@ -21,15 +21,18 @@ EXPORT = runpy.run_path(str(ROOT / "scripts/export_weights.py"))
 
 class LargeFixReleaseTests(unittest.TestCase):
     def test_fix_parameter_count_and_independent_ffns(self):
-        with torch.device("meta"):
-            model = Ouroboros("Ouroboros-1.2B")
-        self.assertEqual(sum(p.numel() for p in model.parameters()), 1242241024)
-        for encoder, decoder in attention_aliases(model):
-            self.assertIs(model.get_parameter(encoder), model.get_parameter(decoder))
-        for stack in (model.p_t5_model, model.t_t5_model):
-            for encoder, decoder in zip(stack.encoder.block, stack.decoder.block):
-                self.assertIsNot(encoder.layer[1].DenseReluDense.wi.weight, decoder.layer[2].DenseReluDense.wi.weight)
-                self.assertIsNot(encoder.layer[1].DenseReluDense.wo.weight, decoder.layer[2].DenseReluDense.wo.weight)
+        counts = {"Ouroboros-92M": 92302336, "Ouroboros-365M": 365179392,
+                  "Ouroboros-770M": 772412928, "Ouroboros-1.2B": 1242241024}
+        for model_id, count in counts.items():
+            with self.subTest(model=model_id), torch.device("meta"):
+                model = Ouroboros(model_id)
+                self.assertEqual(sum(p.numel() for p in model.parameters()), count)
+                for encoder, decoder in attention_aliases(model):
+                    self.assertIs(model.get_parameter(encoder), model.get_parameter(decoder))
+                for stack in (model.p_t5_model, model.t_t5_model):
+                    for encoder, decoder in zip(stack.encoder.block, stack.decoder.block):
+                        self.assertIsNot(encoder.layer[1].DenseReluDense.wi.weight, decoder.layer[2].DenseReluDense.wi.weight)
+                        self.assertIsNot(encoder.layer[1].DenseReluDense.wo.weight, decoder.layer[2].DenseReluDense.wo.weight)
 
     def test_reverse_projection_tracks_updates_and_backpropagates_to_one_parameter(self):
         with patch.dict(MODELS, {"Ouroboros-1.2B": Architecture(16, 32, 1, 2)}):

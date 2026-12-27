@@ -11,7 +11,7 @@ from torch.nn import functional as F
 from transformers import T5Config, T5ForConditionalGeneration, T5Tokenizer
 from transformers.modeling_outputs import BaseModelOutput
 
-from .models import LARGE_FIX_VARIANT, MODELS, PROTEIN_TOKENIZER, T5_DEFAULTS, TEXT_TOKENIZER
+from .models import FIX_MODELS, LARGE_FIX_VARIANT, MODELS, PROTEIN_TOKENIZER, T5_DEFAULTS, TEXT_TOKENIZER
 
 WEIGHT_FORMAT = "ouroboros-dual-v1"
 MAX_LENGTH = 512
@@ -91,7 +91,7 @@ class Ouroboros(nn.Module):
         self.p_t5_model = T5ForConditionalGeneration(T5Config(vocab_size=128, **common))
         self.t_t5_model = T5ForConditionalGeneration(T5Config(vocab_size=32128, **common))
         self.fc_p2t = nn.Linear(arch.width, arch.width, bias=False)
-        if model_id == "Ouroboros-1.2B":
+        if model_id in FIX_MODELS:
             self.fc_t2p = TransposeLinear(self.fc_p2t)
             restore_attention_aliases(self)
         else:
@@ -161,7 +161,7 @@ def load_model(model_id, weights: Path, device="cpu", dtype=torch.float32, task=
     with torch.device("meta"):
         model = Ouroboros(model_id)
     full_spec = checkpoint_state_dict(model)
-    shared_pairs = list(attention_aliases(model)) if model_id == "Ouroboros-1.2B" else []
+    shared_pairs = list(attention_aliases(model)) if model_id in FIX_MODELS else []
     if task == "text2prot":
         del model.p_t5_model.encoder
         del model.t_t5_model.decoder
@@ -178,7 +178,7 @@ def load_model(model_id, weights: Path, device="cpu", dtype=torch.float32, task=
                 raise ValueError("The cached Large checkpoint is retired. Download the current Ouroboros-1.2B Large Fix weights.")
             if set(source.keys()) != full_spec.keys():
                 raise ValueError("The safetensors file does not contain a full dual checkpoint.")
-            if model_id == "Ouroboros-1.2B":
+            if model_id in FIX_MODELS:
                 validate_fix_weights(source.get_tensor, shared_pairs)
             state = {key: source.get_tensor(key) for key in expected}
     else:
@@ -186,7 +186,7 @@ def load_model(model_id, weights: Path, device="cpu", dtype=torch.float32, task=
         original = canonical_state(torch.load(weights, map_location="cpu", weights_only=True, mmap=True))
         if original.keys() != full_spec.keys():
             raise ValueError("The original checkpoint does not contain the full dual model.")
-        if model_id == "Ouroboros-1.2B":
+        if model_id in FIX_MODELS:
             validate_fix_weights(original.__getitem__, shared_pairs)
         state = {key: original[key] for key in expected}
         del original
@@ -198,12 +198,12 @@ def load_model(model_id, weights: Path, device="cpu", dtype=torch.float32, task=
             raise ValueError(f"Invalid tensor shape or dtype for {name}.")
     model.load_state_dict(state, strict=True, assign=True)
     # assign=True replaces Parameters, so restore the FIX identities after loading.
-    if model_id == "Ouroboros-1.2B":
+    if model_id in FIX_MODELS:
         restore_attention_aliases(model)
     restore_embedding_aliases(model)
     model.to(device=device, dtype=dtype)
     # Device/dtype conversions may replace Parameters; preserve aliases afterwards too.
-    if model_id == "Ouroboros-1.2B":
+    if model_id in FIX_MODELS:
         restore_attention_aliases(model)
     restore_embedding_aliases(model)
     return model.eval()
