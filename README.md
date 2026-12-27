@@ -38,7 +38,7 @@ Checkpoint binaries and tokenizer files are hosted on Hugging Face and are exclu
 python scripts/download_weights.py --model Ouroboros-1.2B
 ```
 
-PETase adapter artifacts remain hosted while adaptation is completed. They can be downloaded separately:
+Download the PETase adapter and its required backbone:
 
 ```bash
 python scripts/download_weights.py --model Ouroboros-1.2B-PETase
@@ -80,7 +80,7 @@ ouroboros --task text2prot --model Ouroboros-1.2B \
 
 ### PETase generation
 
-The retained PETase adapter is awaiting adaptation to this backbone. The preset rejects incompatible adapters; the artifacts remain hosted. Once a compatible adapter is available, the [bundled PETase prompt](examples/petase_tier1.json) produces amino-acid sequences in `sequences`.
+Run the [bundled PETase prompt](examples/petase_tier1.json) with the 1.2B backbone and PETase adapter. The output stores the proposed amino-acid sequences in `sequences`.
 
 ```bash
 ./quickstart.sh petase --output outputs/petase.json
@@ -121,7 +121,7 @@ Supply your own `id` and `text` records for other design tasks. `--task both` ru
 
 ### PETase preset — sample multiple design candidates
 
-With a compatible adapter, the preset runs a single bundled prompt, so increasing `--batch-size` does not produce more candidates. Its default is **beam sampling** with four beams and one return. This example requests four candidates for that same prompt.
+The preset runs a single bundled prompt, so increasing `--batch-size` does not produce more candidates. Its default is **beam sampling** with four beams and one return. This example requests four candidates for that same prompt.
 
 ```bash
 ./quickstart.sh petase --decode sample \
@@ -149,7 +149,7 @@ For a baseline without sampling, use `--decode greedy --num-beams 1 --num-return
 | [Ouroboros-770M](https://huggingface.co/CladeTeam/Ouroboros-770M) | 3.89 GB (FP32) | ~1.69 GiB | 6 GiB |
 | **[Ouroboros-1.2B](https://huggingface.co/CladeTeam/Ouroboros-1.2B)** | 6.18 GB (FP32) | ~2.76 GiB | 8 GiB |
 
-The [PETase LoRA adapter](https://huggingface.co/CladeTeam/Ouroboros-1.2B-PETase) is distributed separately. Its weights remain hosted while adaptation is completed; incompatible retained adapters are rejected rather than merged with a different backbone.
+The [PETase LoRA adapter](https://huggingface.co/CladeTeam/Ouroboros-1.2B-PETase) is distributed separately. Its manifest pins the required 1.2B backbone revision and checksum, and the downloader retrieves that backbone automatically.
 
 P2T loads the protein encoder and text decoder. Parameter estimates count shared weights once. The suggested VRAM values are planning budgets for **greedy P2T at batch size 1**, not benchmark results or minimum requirements. Measure peak memory before increasing batch size. These estimates do not cover T2P, PETase beam sampling, or LoRA training.
 
